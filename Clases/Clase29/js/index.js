@@ -30,10 +30,6 @@ SaludarNombre("Carmen", 24, "Web")
 
 
 
-
-let nombre = prompt("Tu nombre")
-let age = prompt("Tu edad")
-
 function nombrada(n, a){
     let mensaje
     if(n=="Pedro" || n=="pedro" || n=="PEDRO"){
@@ -46,4 +42,9 @@ function nombrada(n, a){
     console.log(`Tu nombre es ${n}, y tienes ${a} años. ${mensaje}`)
 }
 
-nombrada(nombre, age)
+nombrada("Carmen", 24)
+
+
+
+let saludar = nombre => console.log('Hola, ' + nombre)
+saludar('Pedro')
