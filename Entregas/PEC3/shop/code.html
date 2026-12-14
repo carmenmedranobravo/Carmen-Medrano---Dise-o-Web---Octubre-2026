@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Ceramics &amp; Drinkware Catalog | CREMA Objects</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<!-- Tailwind CSS with Container Queries and Forms -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config verbatim per Design System -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary": "#040505",
+            "tertiary-container": "#1f1e1a",
+            "secondary": "#7e562e",
+            "surface": "#faf9f7",
+            "on-tertiary-container": "#898580",
+            "on-primary-container": "#878585",
+            "on-secondary-fixed-variant": "#633f19",
+            "tertiary": "#050503",
+            "on-error": "#ffffff",
+            "outline": "#747878",
+            "error": "#ba1a1a",
+            "on-secondary-fixed": "#2d1600",
+            "outline-variant": "#c4c7c7",
+            "primary-fixed": "#e5e2e1",
+            "on-primary": "#ffffff",
+            "surface-tint": "#5f5e5e",
+            "surface-bright": "#faf9f7",
+            "inverse-primary": "#c8c6c5",
+            "on-surface": "#1a1c1b",
+            "on-error-container": "#93000a",
+            "background": "#faf9f7",
+            "secondary-container": "#fdc796",
+            "primary-fixed-dim": "#c8c6c5",
+            "inverse-on-surface": "#f1f1ef",
+            "surface-dim": "#dadad8",
+            "surface-container-low": "#f4f3f1",
+            "surface-container-high": "#e9e8e6",
+            "on-primary-fixed": "#1b1b1c",
+            "on-primary-fixed-variant": "#474746",
+            "tertiary-fixed": "#e7e2dc",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-secondary": "#ffffff",
+            "secondary-fixed-dim": "#f1bc8c",
+            "surface-variant": "#e3e2e0",
+            "surface-container": "#efeeec",
+            "on-tertiary-fixed-variant": "#494642",
+            "on-background": "#1a1c1b",
+            "inverse-surface": "#2f3130",
+            "secondary-fixed": "#ffdcbf",
+            "primary-container": "#1e1e1e",
+            "tertiary-fixed-dim": "#cac6c0",
+            "on-tertiary-fixed": "#1d1b18",
+            "error-container": "#ffdad6",
+            "on-secondary-container": "#79512a",
+            "on-surface-variant": "#444748",
+            "surface-container-highest": "#e3e2e0"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "2.5rem",
+            "gutter": "1.5rem",
+            "space-xl": "4rem",
+            "space-md": "1.5rem",
+            "margin": "3rem",
+            "margin-mobile": "1.25rem",
+            "space-sm": "1rem",
+            "space-xs": "0.5rem",
+            "gutter-mobile": "1rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Plus Jakarta Sans"],
+            "display-hero-mobile": ["Playfair Display"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Playfair Display"],
+            "title-md": ["Plus Jakarta Sans"],
+            "display-hero": ["Playfair Display"]
+          },
+          "fontSize": {
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "title-md": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .material-symbols-outlined.filled {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .custom-card-shadow {
+      box-shadow: 0 4px 20px -2px rgba(113, 109, 104, 0.06);
+    }
+    .custom-card-shadow:hover {
+      box-shadow: 0 16px 36px -4px rgba(113, 109, 104, 0.12);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface antialiased font-body-md text-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed min-h-screen">
+<!-- ========================================================================= -->
+<!-- 1. SHARED COMPONENT: TopNavBar                                            -->
+<!-- ========================================================================= -->
+<header class="sticky top-0 z-50 w-full bg-surface/90 backdrop-blur-md border-b border-surface-container-high shadow-sm transition-all duration-200">
+<div class="max-w-[1360px] mx-auto px-6 md:px-12 h-16 md:h-20 flex items-center justify-between">
+<!-- Brand Logo -->
+<a class="font-headline-md text-headline-md tracking-wider lowercase text-primary hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">crema</a>
+<!-- Primary Navigation Links (Desktop) -->
+<nav aria-label="Main Navigation" class="hidden md:flex items-center space-x-10">
+<a class="text-on-surface-variant font-normal pb-1 hover:text-secondary transition-colors duration-200 font-label-md text-label-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">
+        Home
+      </a>
+<a class="text-primary font-semibold border-b-2 border-primary pb-1 font-label-md text-label-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">
+        Shop
+      </a>
+<a class="text-on-surface-variant font-normal pb-1 hover:text-secondary transition-colors duration-200 font-label-md text-label-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">
+        Futures
+      </a>
+<a class="text-on-surface-variant font-normal pb-1 hover:text-secondary transition-colors duration-200 font-label-md text-label-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">
+        About
+      </a>
+</nav>
+<!-- Trailing Icon Actions -->
+<div class="flex items-center space-x-4 md:space-x-6 text-primary">
+<button aria-label="Search objects" class="hover:text-secondary transition-colors duration-200 active:scale-95 flex items-center p-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full">
+<span class="material-symbols-outlined text-[22px]">search</span>
+</button>
+<button aria-label="Account profile" class="hover:text-secondary transition-colors duration-200 active:scale-95 hidden sm:flex items-center p-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full">
+<span class="material-symbols-outlined text-[22px]">account_circle</span>
+</button>
+<button aria-label="Shopping bag" class="hover:text-secondary transition-colors duration-200 active:scale-95 flex items-center relative p-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full">
+<span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-surface font-label-sm text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-medium transition-transform duration-200" id="bag-count">0</span>
+</button>
+<!-- Mobile Hamburger Button -->
+<button aria-controls="mobile-nav" aria-expanded="false" aria-label="Toggle mobile navigation menu" class="md:hidden p-1.5 rounded-lg text-primary hover:text-secondary hover:bg-surface-container transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary flex items-center" id="mobile-menu-toggle">
+<span class="material-symbols-outlined text-[24px]" id="mobile-menu-icon">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Dropdown Overlay -->
+<div class="hidden md:hidden border-t border-surface-container-high bg-surface/98 backdrop-blur-md px-6 py-6 transition-all duration-300" id="mobile-nav">
+<nav class="flex flex-col space-y-4">
+<a class="text-on-surface-variant font-label-md text-label-md py-2 px-3 rounded-lg hover:bg-surface-container transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#">
+        Home
+      </a>
+<a class="text-primary font-semibold bg-surface-container-low font-label-md text-label-md py-2 px-3 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#">
+        Shop
+      </a>
+<a class="text-on-surface-variant font-label-md text-label-md py-2 px-3 rounded-lg hover:bg-surface-container transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#">
+        Futures
+      </a>
+<a class="text-on-surface-variant font-label-md text-label-md py-2 px-3 rounded-lg hover:bg-surface-container transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" href="#">
+        About
+      </a>
+<div class="pt-4 border-t border-surface-container-high flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Account Access</span>
+<button class="inline-flex items-center space-x-1.5 font-label-sm text-label-sm text-primary py-1.5 px-3 rounded-full border border-surface-container-high">
+<span class="material-symbols-outlined text-[16px]">account_circle</span>
+<span>Sign In</span>
+</button>
+</div>
+</nav>
+</div>
+</header>
+<!-- ========================================================================= -->
+<!-- 2. EDITORIAL HERO & CATEGORY BANNER                                      -->
+<!-- ========================================================================= -->
+<section class="border-b border-surface-container-high bg-surface">
+<div class="max-w-[1360px] mx-auto px-6 md:px-12 pt-6 md:pt-10 pb-6">
+<!-- Breadcrumbs -->
+<nav aria-label="Breadcrumb" class="flex items-center space-x-2 text-on-surface-variant font-label-sm text-label-sm mb-6 uppercase tracking-widest overflow-x-auto whitespace-nowrap">
+<a class="hover:text-secondary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Home</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-secondary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Shop</a>
+<span class="text-outline-variant">/</span>
+<span class="text-primary font-semibold">Ceramics &amp; Drinkware</span>
+</nav>
+<div class="relative rounded-2xl overflow-hidden shadow-sm border border-surface-container-high group">
+<div class="relative w-full aspect-[16/9] md:aspect-[21/9] max-h-[520px] overflow-hidden bg-stone-900 flex items-center justify-center">
+<img alt="Ceramic coffee cup on tiled floor" class="absolute inset-0 w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnkapulvzCdusP8J7OPSFLamjvk-GZ6BIh_6wMb3THezy2Q1dYhn6yvyPXkEVM9rgy_R22IDuvcYywCrrgAIFYGkJkQrmlvnWuW56cnBqvOSuHskWPw-BNWKvAvwPoNwQO2ymlntPRecnFQnRZrP8rfuYieIgins9GYrkYC0bssBaNbYsCdJ1MfqPUsHdX85wLNW--dJ56_gIM6QjXboMydo2V20FQAzYJSN9vXZOxOwOQbzUOhvOe"/>
+<div class="absolute inset-0 bg-stone-950/20" style="background-color: rgba(0, 0, 0, 0.25);"></div>
+<h1 class="relative z-10 text-white font-headline-lg text-3xl sm:text-4xl md:text-5xl font-normal tracking-tight text-center px-4">Made for slow mornings.</h1>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 3. FILTER & SORT TOOLBAR                                                 -->
+<!-- ========================================================================= -->
+<section class="sticky top-16 md:top-20 z-40 bg-surface/95 backdrop-blur-md border-b border-surface-container-high py-4 transition-all">
+<div class="max-w-[1360px] mx-auto px-6 md:px-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+<!-- Category Pills -->
+<div aria-label="Filter products by category" class="flex items-center space-x-2 overflow-x-auto w-full md:w-auto pb-1 md:pb-0 scrollbar-none" role="tablist">
+<button class="category-chip px-5 py-2 rounded-full font-label-sm text-label-sm bg-primary text-surface transition-all whitespace-nowrap shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-category="all">
+        All Objects (18)
+      </button>
+<button class="category-chip px-5 py-2 rounded-full font-label-sm text-label-sm bg-surface-container text-on-surface-variant hover:bg-surface-variant hover:text-primary transition-all whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-category="stripes">
+        Stripes &amp; Checks (8)
+      </button>
+<button class="category-chip px-5 py-2 rounded-full font-label-sm text-label-sm bg-surface-container text-on-surface-variant hover:bg-surface-variant hover:text-primary transition-all whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-category="floral">
+        Floral &amp; Nature (2)
+      </button>
+<button class="category-chip px-5 py-2 rounded-full font-label-sm text-label-sm bg-surface-container text-on-surface-variant hover:bg-surface-variant hover:text-primary transition-all whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-category="sets">
+        Stackable Sets (4)
+      </button>
+<button class="category-chip px-5 py-2 rounded-full font-label-sm text-label-sm bg-surface-container text-on-surface-variant hover:bg-surface-variant hover:text-primary transition-all whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-category="tumblers">
+        Tumblers (3)
+      </button>
+</div>
+<!-- Controls: Filter Concern, Sort & Count -->
+<div class="flex items-center justify-between md:justify-end w-full md:w-auto space-x-4">
+<button class="inline-flex items-center space-x-2 px-4 py-2 rounded-full border border-surface-container-highest hover:border-secondary font-label-sm text-label-sm text-on-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Filter by Style &amp; Glaze</span>
+</button>
+<div class="relative">
+<select aria-label="Sort product catalog" class="appearance-none bg-surface-container pl-4 pr-9 py-2 rounded-full border-none font-label-sm text-label-sm text-on-surface cursor-pointer focus:ring-1 focus:ring-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" id="sort-select">
+<option value="featured">Sort by: Featured</option>
+<option value="price-asc">Price: Low to High</option>
+<option value="price-desc">Price: High to Low</option>
+<option value="name-asc">Name: A to Z</option>
+</select>
+<span class="material-symbols-outlined text-[16px] absolute right-3 top-2.5 pointer-events-none text-on-surface-variant">keyboard_arrow_down</span>
+</div>
+<span class="text-on-surface-variant font-label-sm text-label-sm hidden lg:inline-block border-l border-surface-container-highest pl-4" id="catalog-counter">Showing 18 objects</span>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 4. RESPONSIVE PRODUCT CATALOG GRID                                        -->
+<!-- ========================================================================= -->
+<main class="max-w-[1360px] mx-auto px-6 md:px-12 py-12">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 transition-all duration-300" id="product-grid">
+<!-- Product Card 1 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="stripes" data-featured="1" data-name="Red Stripes Mug" data-price="38">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            STRIPES
+          </span>
+<button aria-label="Add Red Stripes Mug to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Red Stripes Mug" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3S9tgU-tEtZNji9INcpXG1Irofro_QRa29ehKJ-jXBRCqeiffKFzFDsJU8ZWfC-XJ4j0vOwcXZFU7ZkR90C9KB6eCgM9QMugxR3PjWS8SRvfd_SY6DF87HZEJnTRxeuCRhxYJj66JcPzksc6vlxdw03FlT1vgeYWNZ0kLaxFdFPcVW9J2-xkWtDP8dweA1KSF_3aRbJJ8WpZ2BeOVMxU-Lplwo2ZFjz7C45EX24Q3nfHI3vTzi4Hu"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Handmade Stoneware</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.9 <span class="text-on-surface-variant ml-1 font-light">(68)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Red Stripes Mug
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Hand-painted red stripes with an organic ergonomic handle, thoughtfully imagined to blend with every interior.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€38</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="stripes" data-featured="2" data-name="Choco Stripes Mug" data-price="42">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            EARTHEN
+          </span>
+<button aria-label="Add Choco Stripes Mug to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Choco Stripes Mug" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSBdjVaUsjBQLTp4IQChDYTrm242XVmFSjzp3ARni-zV8OU0mnPmZfjYbw8fWN_CJsVtaFxCaD8bHRtjEd03Qa3Hm31Nd5-jSGQ-ly4oIzsMUlCnUVx5Xq0EnJyqX8a0mU8Opczxo03tEuhlM84lTY6FkpHCrMQP2CYXuRKmh9t07QxIwJEs94K6xmE5w7c4OpY8-1qsbL87IENzrxILExU0rsOuXtwy6eAbKaUqQm9262lfXaZG5J"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Ceramic Glaze</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              5.0 <span class="text-on-surface-variant ml-1 font-light">(54)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Choco Stripes Mug
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Earthy mocha vertical stripes glazed over smooth off-white ceramic with a generous circular handle.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€42</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="stripes" data-featured="3" data-name="Warm Brown Stripes Mug" data-price="38">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            HANDMADE
+          </span>
+<button aria-label="Add Warm Brown Stripes Mug to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Warm Brown Stripes Mug" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkp_XoiVuHB46AjJ46IXbu6dStnJud7NnC_fOplujBE4skuYOQR86dbUJbJysqFFA0PtLxcOzskz6IKJ8HyBRxvlGEkJYN3vxuDZbs0a_CLQ3NKobgdz9uqaSP5hgpTBq3P_jD8aqrPu9_kUx7rMvTD5zfuCccQJSvmWBXjzxAjSJD7cSQzozg-pptV7OaPI2kpQ_UC5j3aJKiYuPSUJfxXa0mBCP3cbs1AwRAX1Hf1-D9AETywx3a"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Poured Stoneware</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.9 <span class="text-on-surface-variant ml-1 font-light">(92)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Warm Brown Stripes Mug
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Hand-poured white stoneware with chocolate bands and a sweet hidden interior heart detail.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€38</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="stripes" data-featured="4" data-name="Wavy Cobalt Stripes Mug" data-price="40">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            WAVY
+          </span>
+<button aria-label="Add Wavy Cobalt Stripes Mug to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Wavy Cobalt Stripes Mug" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANJ40OS_O5u36WjT2IDos-5BLmeQA4IVRuLhUUNy4CYFJbl7AwvhvETE_2aeuBrk1ulbLMTeSd2KvE5U7m-vmyS9U3KOSbFgsh91huiWvx7IHfrNVBrtnRCEmIs61M0JRRIlY_IGsyVnswofclRCk4RArpkl2dxh1rYgybC7ekpJQSbC8Jt8HJOWVYrGfrtf2KtuIQPIy_7LOKzi_Gmelh4nef0ivs3YREcuef6k4EbOP23fOOmGCf"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Pinched Clay</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.8 <span class="text-on-surface-variant ml-1 font-light">(47)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Wavy Cobalt Stripes Mug
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Organic pinched ceramic with vivid blue ripples and asymmetric silhouette celebrating imperfect form.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€40</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 5 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="stripes" data-featured="5" data-name="Muted Slate Stripe Cup" data-price="36">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            MINIMAL
+          </span>
+<button aria-label="Add Muted Slate Stripe Cup to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Muted Slate Stripe Cup" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTo7zvUoPFaGchDdI_bRu6we9Oawj3Kw6kgk7_dTkPzQA7CBxcKPtUPXIAfi0hluPLG0VhF8a9X98GanEmQ55BEgV9dw38jqy2X3KrWJPRXBk9oZzmCdeAaoqTdLq470ksTvggLG4o4C635PybEQyaz7XuntjhIyAdybXySTf6NloYsHFC3vhNfjJ6XV64yoCTZlSuXD5GNW7O9rIDFeangdct0ID-NQkk4OzNZG7qOWdYi5FKmw66"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Architectural Clay</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.9 <span class="text-on-surface-variant ml-1 font-light">(39)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Muted Slate Stripe Cup
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Soft blue-grey rhythmic brushwork on a wide-bottom ceramic mug with tapered rim and ribbed handle.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€36</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 6 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="floral sets stripes" data-featured="6" data-name="Pastel Flora &amp; Striped Cup Set" data-price="65">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            SET OF 2
+          </span>
+<button aria-label="Add Pastel Flora &amp; Striped Cup Set to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Pastel Flora &amp; Striped Cup Set" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZpJcHR4ulKLD95eUy1nwZzNzHSPcLgMCep64TBVESt6ibvogWGaQ2ISmB4Vq5b99LKmcnAY-dCx9YdyeiI7ilLLVYJDFmySXOBpwuR0Yz4FmOZfWfbbm5MTZdiSbn80tJlur4oKxCPBO3hBln1FR1ya_Us39rjn2BqVr5GHlV_7yngZhY20kmIxSA0eO_1VFhQAsV7IAbDp1r-umrOdn9PkQTv063gzmH5E-v-ewdN19BwyqMC_rw"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Stackable Pair</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              5.0 <span class="text-on-surface-variant ml-1 font-light">(83)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Pastel Flora &amp; Striped Cup Set
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Stackable duo featuring hand-drawn meadow florals and gentle matcha stripes on creamy hand-molded clay.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€65</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 7 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="floral" data-featured="7" data-name="Cherry Blossom Field Mug" data-price="34">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            FLORAL
+          </span>
+<button aria-label="Add Cherry Blossom Field Mug to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Cherry Blossom Field Mug" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL3t-TTgIDeA_51qX8EQb-ADFlQWdtLCmTQFDWqu9JGUBTdMq79ikRVAQjvQxVPGIb0ujqN3LMFEBr72arZI6s6U9tvpcdyj9WvqUNIw5eUmI379_HddUGzhg-6IiFHeOpZt-eshKb3MlFQkDo1QqTiiz9Da-F-j_iOnBIwAZ_vdHtAoxwuXXZ79haEI0srtpifzA30jziwjWOL_UO6RHf_nj3Z_0mOqVMnK_YgQV3c-_Gn2B-x6A7"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Hand-Painted Porcelain</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.8 <span class="text-on-surface-variant ml-1 font-light">(45)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Cherry Blossom Field Mug
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Hand-painted red &amp; pink floral motifs on speckled porcelain with sculpted handle.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€34</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 8 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="stripes sets" data-featured="8" data-name="Monochrome Checkered Stackable Mugs" data-price="58">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            CHECKERED
+          </span>
+<button aria-label="Add Monochrome Checkered Stackable Mugs to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Monochrome Checkered Stackable Mugs" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzYl40hv31FfVm8n3shinpLwVzbpDtO8newqBYmC6-cSHM6QUOnll0LmzGjIJw-lfR0lJrZb6nUNcEU2JGvnkS1vEK2eWmarpQ5law2aS3V4TtdisiWNdaFusiaKNoUJc1NSx5AhS12ALebByVUfjgvGN-0LBOnvyi9bDUY-s_dHK-jz6_BSG4ZiTWT8HWuT9G_HRmspbSQLanjw9vAAwzDtBzIJF67lOPWDAiSd1hIqlSrO_x1mzc"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Stackable Pair</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              5.0 <span class="text-on-surface-variant ml-1 font-light">(110)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Monochrome Checkered Stackable Mugs
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Bold raw black-and-cream checkered stoneware with interlocking stackable design.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€58</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 9 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="tumblers stripes" data-featured="9" data-name="Mocha Check Tumbler" data-price="32">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            TUMBLER
+          </span>
+<button aria-label="Add Mocha Check Tumbler to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Mocha Check Tumbler" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhRmjqrTwmXo_C6zDewAwA_zhGrPsGBpB-wbihHjT_ZHBbei6zJgPzF1SVCV8ZDtExO6X5-5hoFPiNjusdcKT42rQHtjRdBiESUKzz51Y3ioRU8bWwBe1aBci6bPbbB_hNWpIV7fukidX2tjFY-21OEmHBcdTb03uuey4RVdt3EoC6oPNaFNEeVtXjI-AE54NA1bqN4ySTbbMAY6YGNRKw3BmxEqTFTDXS6tQhqbS0W2nX0zqP_D59"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Handleless Cup</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.8 <span class="text-on-surface-variant ml-1 font-light">(34)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Mocha Check Tumbler
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Minimal handleless checkered ceramic cup with terracotta rim and warm chocolate grid glaze.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€32</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 10 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="tumblers stripes" data-featured="10" data-name="Plum Checker Vessel" data-price="35">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            VESSEL
+          </span>
+<button aria-label="Add Plum Checker Vessel to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Plum Checker Vessel" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxjobNqYhNGxaOtOovRZ3iWfH61Hq3AdhSc83G5CZTHyoWp4gQ-6PyGpJt1z1l4fx7WkyAAzf-kF15dZwZayB2L73K4TOH18aMncaaQHZwc9mogIoKu8dNrp7Crjjqj27SbBRqjuEaIx-JHy2lEH6ui0ZDMnbPNACgSF_abjSwQRbxlD16FhymuJqFxZKHQGfrhwy7XXNtWdA_e9oDxilPxrjGRxvahcgsji-v_dQisqKo4z9025cw"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Glazed Bowl &amp; Cup</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.9 <span class="text-on-surface-variant ml-1 font-light">(51)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Plum Checker Vessel
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Wavy lilac and butter yellow hand-glazed check pattern in a rounded versatile tea vessel.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€35</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 11 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="stripes" data-featured="11" data-name="Patchwork Harlequin Mug" data-price="48">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            GEOMETRIC
+          </span>
+<button aria-label="Add Patchwork Harlequin Mug to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Patchwork Harlequin Mug" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgqO9YG_my3xA2a6dtV4B_zDoK52Yi4qz1YIiezugJNC4n47c2L4PajrF45bO2OVQaaQR-9K4a1RpGbHbvSQ0tVqEg9zaD-QL7dK48Ei5TUCn1pV0h7q3_InWtP_qT9fYfKp-ePJXMBLTM5JZSKMQW2fRe8S1zlWPIUF9yuU3z0kcpJ_Y4pCuLM0uzGYaW0IjMjFLf8XR2zPvduez1tKrgkNo52EjkQq2iIwXtnPAdvkuPEvsyVLY6"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Studio Ceramic</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.9 <span class="text-on-surface-variant ml-1 font-light">(62)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Patchwork Harlequin Mug
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Multi-color geometric ceramic cup with sculpted glossy black handle and muted earth block glazes.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€48</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 12 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="floral sets" data-featured="12" data-name="Speckled Moss Duo Mugs" data-price="54">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            SPECKLED
+          </span>
+<button aria-label="Add Speckled Moss Duo Mugs to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Speckled Moss Duo Mugs" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJCJrKHz3eqOGYHEQJVs1jWQe_RhXwQ_lmL_th7WwSOtmcwpHVBpypz60OcbtRmrRNOBQIW9_WPhqvzMj5GYg0ZCOdV9d18GWxKwxedJ0yUYBnlNS7E5G5Cop5ZNTqMS84PC4cuYOLimHN-KegRTvd5t9NzO7KQhAfPd4hhRzmJe_04zG2CueER0Sgw8AK5HH8qe9iHYVINU8vbOqOIy85_aCpROrugHx0sCsb7hE1egC1I5EDMqLW"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Stackable Stoneware</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              5.0 <span class="text-on-surface-variant ml-1 font-light">(77)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Speckled Moss Duo Mugs
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Earthy olive green glazed stackable stoneware with mineral speckling and smooth tactile finish.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€54</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 13 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="stripes sets" data-featured="13" data-name="Candy Stripe Cappuccino Pair" data-price="60">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            PAIR SET
+          </span>
+<button aria-label="Add Candy Stripe Cappuccino Pair to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Candy Stripe Cappuccino Pair" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSHhDt6RDhEQOGt4razK_TKrbfWJyI52Ib0yyxErsCQAK24BP_BealD3dbEDwZvNdfkZEf7NKw2a_BZRTHTkgkG-qETgfoM_umdykKCcpBMuAkfbLmK63MaSEG8L2z4CG3QAo__Kk_NJcaWVTQXVlg0ydMlv5Lirf_CFTdB2gZfjtnUsk1fJi3nhR2YZl3JNLrFjVZOGCnFiHb6ZwqKcG-j3QdQFwfNOLhfvnuhy984HiMnCZkUTxi"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Cappuccino Set</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.9 <span class="text-on-surface-variant ml-1 font-light">(41)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Candy Stripe Cappuccino Pair
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Set of two wide-brimmed glossy red striped cups made for slow morning coffee rituals.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€60</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 14 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="sets" data-featured="14" data-name="Dark Amber Glaze Duo" data-price="52">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            AMBER GLOSS
+          </span>
+<button aria-label="Add Dark Amber Glaze Duo to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Dark Amber Glaze Duo" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa5iB8U-opaO7928oH17RsOoqcurzfqTzXbopl9ekhqoKJkATJ7XVxNaMIWp0NMScBb6OTL6oETaVeRbU-XN2XZ_2f8e-_z3DrPggnesmn9upE06-kik-MuO8eFmZ0pELVvl1dThZHa3RiWudPBmYWGQE_Nsz5t4CS4c2ZOZjHxrQl0cHiK9oBhdEZUFFV2cidt4Jkp4E1GmE6f0YYXlv96yy2h7VmZ_BMGaFVGfwAE8cLXJS5jMKj"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>High-Gloss Stoneware</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.8 <span class="text-on-surface-variant ml-1 font-light">(35)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Dark Amber Glaze Duo
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Rich chestnut brown high-gloss ceramic mugs stacked with artisanal looped side handles.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€52</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 15 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="tumblers stripes" data-featured="15" data-name="Fluted Espresso Stripe Cup" data-price="28">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            ESPRESSO
+          </span>
+<button aria-label="Add Fluted Espresso Stripe Cup to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Fluted Espresso Stripe Cup" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCziEjzoUW1YCwvzgQdRaXIWkH74P-i_xNnJ4UI85P-WcgH3ptSMxtefpZIvsJFQfjdhArD1jb595Q5iY4yhIOpfjdbp34zR6HZ2PMZsSLvocHHI1jEBgawdE1tZ3SKG4eweXaL-KXDoLpKZw28-sm_gN52e-8wEE6IwwW_jRoAwneR4emfkE0h_XZWxhLunvjexYnb7VW9dx2e4kz67yEFgUsXP_FDo7W1ugTiEyLB6fTmbsZm5CYt"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Demitasse 90ml</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.9 <span class="text-on-surface-variant ml-1 font-light">(29)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Fluted Espresso Stripe Cup
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Compact espresso mug with contrast striped glaze and deep dark thumb-ring handle.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€28</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 16 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="floral" data-featured="16" data-name="Star Doodle Cream Mug" data-price="36">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            CELESTIAL
+          </span>
+<button aria-label="Add Star Doodle Cream Mug to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Star Doodle Cream Mug" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGOKtcy10B6gBMzGfgTBfszT-AExr0Yj3EHy1ZlskQzu8QBsVK48zi0K4eZym32ZqMT8d-sTjG2F5Jh7JqPUDAIZ6NtsF3C0P0rnvgCeIBDpL6Zs6pCBAYqASyvTrQc3dX6LjL83ABiNNmBy77iRlPLflE2h1qw18R23QYrC5ytghmsFaCYotzVcD8mk6qMnZnXf5f5VLUoQM4oUpKfwgK2heJF6sgRbC2BNWppI4AFgRn9pNESFzj"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Raw Cream Clay</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.9 <span class="text-on-surface-variant ml-1 font-light">(65)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Star Doodle Cream Mug
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Hand-carved celestial star doodles on raw stoneware clay with glossy protective interior seal.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€36</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 17 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="floral stripes" data-featured="17" data-name="Rustic Clay Star Cup" data-price="38">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            WOOD-FIRED
+          </span>
+<button aria-label="Add Rustic Clay Star Cup to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Rustic Clay Star Cup" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb-3TARn3sRUlK-zcL6GSBivYJFpNr-Z8BcZW5HdKo4Dtq2DkfbU-ekmeM0NVQyEUff_l-sD9OGVUN3rMs6BzamaU6X_0YRt_B7VjNfBvoTaqaTgc8CfHPaVk18Jo5H47BtomnQVZC6mECfkF9cTq06zLCS2ybpSlux7i_9rhFILJ-kUWBMwAtpmuus5GjC7AXKullRlyjcRZ2mvPMtEwD3CRRrgCCYtNkKqdEw3ZNrwdQ1xyTyi9h"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Dark Stoneware</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              5.0 <span class="text-on-surface-variant ml-1 font-light">(48)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Rustic Clay Star Cup
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Wood-fired dark stoneware with embossed star motif, sculpted lip, and organic earthy glazing.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€38</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+<!-- Product Card 18 -->
+<article class="product-card bg-surface-container-lowest rounded-xl p-4 flex flex-col justify-between custom-card-shadow border border-surface-container-high/60 transition-all duration-300 group" data-categories="stripes" data-featured="18" data-name="Morning Glow Stripe Cup" data-price="36">
+<div>
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-6 mb-5">
+<span class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm border border-surface-container-high px-2.5 py-1 rounded-full text-secondary font-label-sm text-[9px] uppercase tracking-wider">
+            MORNING
+          </span>
+<button aria-label="Add Morning Glow Stripe Cup to wishlist" class="wishlist-btn absolute top-3 right-3 text-on-surface-variant/40 hover:text-secondary cursor-pointer transition-colors p-1 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<img alt="Morning Glow Stripe Cup" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7vneEei4mMgiANVggLihScKxccXz5YiV-lC2ElhB3ZwcsI3MdB19n45WGw9pYdwJfsWct1jBw2VEehiRzJZ64ATFCnumNkgz1aKma-_iTKy4IzI3zV4NdIzB_jmzKWNYmCVQU6pgU-Wn-uBCfut1dcOeLShUzn8_j-MC7-vht977B7T0AJUkz9CmLoBtNdpqh5mMfBGopwjXN3waUAO0rYG_Mz3qF-6nUN_Qqd8lAQGNyZ0RaeVAy"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Hand-Thrown Stoneware</span>
+<span class="flex items-center text-secondary text-xs">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.9 <span class="text-on-surface-variant ml-1 font-light">(58)</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight group-hover:text-secondary transition-colors">
+            Morning Glow Stripe Cup
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Hand-pinched warm neutral ceramic cup with raw earthen base, ideal for slow filter coffee mornings.
+          </p>
+</div>
+</div>
+<div class="pt-5 mt-4 border-t border-surface-container-low flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary">€36</span>
+<button class="add-to-bag-btn px-6 py-2.5 rounded-full bg-primary text-surface font-label-md text-label-md hover:bg-secondary active:scale-95 transition-all duration-200 shadow-sm flex items-center space-x-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+<span>Add to Bag</span>
+</button>
+</div>
+</article>
+</div>
+<!-- ========================================================================= -->
+<!-- 5. CAPSULE BREAK / PROMO BANNER (Handmade Ceramic Spotlight)              -->
+<!-- ========================================================================= -->
+<div class="my-16 rounded-2xl overflow-hidden relative border border-surface-container-high bg-surface-container-low shadow-sm transition-opacity duration-300" id="capsule-banner">
+<div class="grid grid-cols-1 lg:grid-cols-12 items-center min-h-[380px]">
+<!-- Imagery Left Side -->
+<div class="lg:col-span-7 h-64 lg:h-full relative overflow-hidden bg-surface-variant flex items-center justify-center p-8">
+<img alt="The Ceramic Capsule / Small-Batch Handmade Mug Series" class="w-full h-full object-contain max-h-[340px] drop-shadow-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzYl40hv31FfVm8n3shinpLwVzbpDtO8newqBYmC6-cSHM6QUOnll0LmzGjIJw-lfR0lJrZb6nUNcEU2JGvnkS1vEK2eWmarpQ5law2aS3V4TtdisiWNdaFusiaKNoUJc1NSx5AhS12ALebByVUfjgvGN-0LBOnvyi9bDUY-s_dHK-jz6_BSG4ZiTWT8HWuT9G_HRmspbSQLanjw9vAAwzDtBzIJF67lOPWDAiSd1hIqlSrO_x1mzc"/>
+<div class="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-surface-container-low/80 hidden lg:block"></div>
+</div>
+<!-- Editorial Details Right Side -->
+<div class="lg:col-span-5 p-8 lg:p-12 flex flex-col justify-center">
+<span class="text-secondary font-label-sm text-label-sm uppercase tracking-widest mb-2 font-semibold">Studio Capsule No. 04</span>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight mb-3">
+          Small-Batch Handmade Ceramic Series
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6 font-light">
+          Pinched, hand-painted, and kiln-fired by skilled artisans. Each piece carries tactile character and subtle variations that make everyday morning rituals extraordinary.
+        </p>
+<div class="flex items-baseline space-x-3 mb-6">
+<span class="font-headline-sm text-headline-sm text-primary font-medium">€98</span>
+<span class="font-body-md text-body-md text-on-surface-variant line-through">€118 value</span>
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[10px] tracking-wide">STUDIO SET</span>
+</div>
+<div>
+<button class="px-8 py-3 rounded-full border border-primary text-primary hover:bg-primary hover:text-surface font-label-md text-label-md tracking-wider uppercase transition-all duration-200 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            Discover the Capsule
+          </button>
+</div>
+</div>
+</div>
+</div>
+<!-- ========================================================================= -->
+<!-- 7. PAGINATION & CATALOG FOOTNOTE                                          -->
+<!-- ========================================================================= -->
+<div class="mt-16 pt-8 border-t border-surface-container-high flex flex-col items-center text-center space-y-4">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant" id="footer-count-text">Viewing 18 of 18 Ceramic Objects</span>
+<div class="w-48 h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="w-full h-full bg-primary rounded-full transition-all duration-300" id="footer-progress-bar"></div>
+</div>
+<div class="pt-2 flex items-center space-x-6 text-on-surface-variant font-label-sm text-label-sm">
+<a class="hover:text-secondary transition-colors flex items-center space-x-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">
+<span>Explore Living Objects</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<span class="text-outline-variant">•</span>
+<button class="hover:text-secondary transition-colors flex items-center space-x-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" id="back-to-top-btn">
+<span>Back to Top</span>
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+</button>
+</div>
+</div>
+</main>
+<!-- ========================================================================= -->
+<!-- 8. PRE-FOOTER PROMO / CLOSING BANNER                                      -->
+<!-- ========================================================================= -->
+<section class="max-w-[1360px] mx-auto px-6 md:px-12 py-10">
+<div class="relative w-full aspect-[16/9] min-h-[460px] max-h-[560px] rounded-2xl overflow-hidden shadow-sm flex items-center justify-center text-center">
+<img alt="Artisanal ceramic studio morning pour atmosphere" class="absolute inset-0 w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkkvOEohlutmvJcFNlRgI2zRzQj96OLPrdqbXKU-wFCCqO0UceXWFzwOFjDAa1PUUMfzUOioHjBb3w4mef0GPZdSTwg0SK1Zv1twamUYT9iPEGqNQZuO_UA02XlA5GM5B40pfGUO3aEYzL2_a3BPQKz2It17iOquY87kY6JX_u9QcanYKV0FXH76Nuee9vGbZWZLOe89VFD47Ef4eNXoh9JEh0akwij52RqCuyT3PVPciwSFO0Qi-l"/>
+<div class="absolute inset-0 bg-primary/45 backdrop-blur-[2px]"></div>
+<div class="relative z-10 max-w-2xl px-6 py-8">
+<span class="inline-block px-3 py-1 rounded-full bg-surface/20 text-surface backdrop-blur-md font-label-sm text-label-sm uppercase tracking-widest mb-4">Morning Rituals</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-surface mb-5 leading-tight">The Art of the Morning Pour</h2>
+<p class="font-body-lg text-body-lg text-surface/90 max-w-xl mx-auto mb-8 leading-relaxed">Join the Crema Studio Dispatch for small-batch release announcements, archive sales, and studio notes.</p>
+<a class="inline-flex items-center justify-center rounded-full bg-surface text-primary px-8 py-3.5 font-label-md text-label-md hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors duration-200 active:scale-95 shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface" href="#newsletter">Join Studio Dispatch</a>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 9. SHARED COMPONENT: Footer                                               -->
+<!-- ========================================================================= -->
+<footer class="w-full bg-surface-container-low border-t border-surface-container-high mt-8" id="newsletter">
+<div class="max-w-[1360px] mx-auto px-6 md:px-12 pt-16 pb-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16">
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-2xl p-8 border border-surface-container-high/80 flex flex-col justify-between shadow-sm">
+<div class="mb-6">
+<a class="font-headline-lg text-headline-lg lowercase text-primary block mb-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">crema.</a>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6 font-light">Tactile living objects and slow ritual ceramics. Hand-thrown and small-batch finished in Europe.</p>
+<!-- Interactive Newsletter Form -->
+<div id="newsletter-container">
+<form class="flex flex-col sm:flex-row gap-2" id="newsletter-form">
+<input class="flex-grow px-4 py-3 rounded-full bg-surface-container-low border border-surface-container-high text-primary placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary transition-colors" id="newsletter-email" placeholder="Enter your email address" required="" type="email"/>
+<button class="rounded-full bg-primary text-surface px-6 py-3 font-label-md text-label-md hover:bg-secondary transition-colors duration-200 uppercase tracking-wider active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="submit">Join</button>
+</form>
+</div>
+</div>
+<p class="font-label-sm text-label-sm text-outline tracking-wider uppercase">SMALL BATCH ONLY • NO SPAM EVER</p>
+</div>
+<div class="lg:col-span-8 lg:pl-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+<div>
+<h5 class="font-label-md text-label-md text-primary font-semibold uppercase tracking-wider mb-4">COLLECTIONS</h5>
+<ul class="space-y-2.5">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Mugs &amp; Drinkware</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Stripes &amp; Checkers</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Stackable Sets</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Studio Tumblers</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-label-md text-primary font-semibold uppercase tracking-wider mb-4">CLIENT CARE</h5>
+<ul class="space-y-2.5">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">FAQ</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Order Inquiries</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Shipping &amp; Breakage</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Ceramic Care Guide</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-label-md text-primary font-semibold uppercase tracking-wider mb-4">THE STUDIO</h5>
+<ul class="space-y-2.5">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Our Philosophy</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Kiln &amp; Glaze Craft</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Sustainability</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">Artisan Journal</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-label-md text-primary font-semibold uppercase tracking-wider mb-4">REGION</h5>
+<div class="space-y-2.5">
+<button class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full border border-surface-container-high bg-surface-container-lowest text-primary text-body-sm font-body-sm hover:border-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" type="button">
+<span class="material-symbols-outlined text-[16px]">public</span>
+<span>Europe (EUR €)</span>
+</button>
+<p class="font-body-sm text-body-sm text-outline">Duties included at checkout.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-surface-container-high flex flex-col md:flex-row items-center justify-between gap-4">
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center md:text-left">© 2024 CREMA Living Objects. All rights reserved. Tactile living ceramics hand-thrown with intention.</p>
+<div class="flex items-center space-x-6 text-on-surface-variant font-label-sm text-label-sm">
+<a class="hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">TERMS OF SERVICE</a>
+<a class="hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">PRIVACY POLICY</a>
+<a class="hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded" href="#">ACCESSIBILITY</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- ========================================================================= -->
+<!-- JAVASCRIPT: Full Interaction Implementation                               -->
+<!-- ========================================================================= -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // -------------------------------------------------------------------------
+    // 1. Mobile Hamburger Menu Toggle
+    // -------------------------------------------------------------------------
+    const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+    if (mobileMenuToggle && mobileNav) {
+      mobileMenuToggle.addEventListener('click', () => {
+        const isHidden = mobileNav.classList.contains('hidden');
+        if (isHidden) {
+          mobileNav.classList.remove('hidden');
+          mobileMenuIcon.textContent = 'close';
+          mobileMenuToggle.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileNav.classList.add('hidden');
+          mobileMenuIcon.textContent = 'menu';
+          mobileMenuToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    // -------------------------------------------------------------------------
+    // 2. Shopping Bag Counter & "Add to Bag" Feedback
+    // -------------------------------------------------------------------------
+    let cartCount = 0;
+    const bagCountEl = document.getElementById('bag-count');
+    const addButtons = document.querySelectorAll('.add-to-bag-btn');
+
+    addButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        cartCount += 1;
+        if (bagCountEl) {
+          bagCountEl.textContent = cartCount;
+          bagCountEl.classList.add('scale-125');
+          setTimeout(() => bagCountEl.classList.remove('scale-125'), 200);
+        }
+
+        const originalHtml = btn.innerHTML;
+        btn.innerHTML = '<span class="material-symbols-outlined text-[16px] mr-1">check</span> Added ✓';
+        btn.classList.add('bg-secondary');
+
+        setTimeout(() => {
+          btn.innerHTML = originalHtml;
+          btn.classList.remove('bg-secondary');
+        }, 1100);
+      });
+    });
+
+    // -------------------------------------------------------------------------
+    // 3. Wishlist Heart Toggle
+    // -------------------------------------------------------------------------
+    const wishlistButtons = document.querySelectorAll('.wishlist-btn');
+    wishlistButtons.forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const isFavorited = icon.classList.contains('filled');
+
+        if (isFavorited) {
+          icon.classList.remove('filled', 'text-red-600');
+          btn.classList.add('text-on-surface-variant/40');
+          btn.classList.remove('text-red-600');
+          btn.setAttribute('aria-label', 'Add to wishlist');
+        } else {
+          icon.classList.add('filled', 'text-red-600');
+          btn.classList.remove('text-on-surface-variant/40');
+          btn.classList.add('text-red-600');
+          btn.setAttribute('aria-label', 'Remove from wishlist');
+        }
+      });
+    });
+
+    // -------------------------------------------------------------------------
+    // 4. Category Filtering & Real-time Counter Update
+    // -------------------------------------------------------------------------
+    const categoryChips = document.querySelectorAll('.category-chip');
+    const productCards = Array.from(document.querySelectorAll('.product-card'));
+    const capsuleBanner = document.getElementById('capsule-banner');
+    const catalogCounter = document.getElementById('catalog-counter');
+    const footerCountText = document.getElementById('footer-count-text');
+    const footerProgressBar = document.getElementById('footer-progress-bar');
+    let activeCategory = 'all';
+
+    function updateCatalogDisplay() {
+      let visibleCount = 0;
+
+      productCards.forEach((card) => {
+        const itemCategories = (card.getAttribute('data-categories') || '').split(' ');
+        const matchesCategory = activeCategory === 'all' || itemCategories.includes(activeCategory);
+
+        if (matchesCategory) {
+          card.classList.remove('hidden');
+          visibleCount += 1;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      // Show capsule banner in 'all' and 'sets' categories
+      if (capsuleBanner) {
+        if (activeCategory === 'all' || activeCategory === 'sets') {
+          capsuleBanner.classList.remove('hidden');
+        } else {
+          capsuleBanner.classList.add('hidden');
+        }
+      }
+
+      // Update counters
+      const countString = `Showing ${visibleCount} object${visibleCount === 1 ? '' : 's'}`;
+      if (catalogCounter) {
+        catalogCounter.textContent = countString;
+      }
+      if (footerCountText) {
+        footerCountText.textContent = `Viewing ${visibleCount} of 18 Ceramic Objects`;
+      }
+      if (footerProgressBar) {
+        const pct = Math.round((visibleCount / 18) * 100);
+        footerProgressBar.style.width = `${pct}%`;
+      }
+    }
+
+    categoryChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        categoryChips.forEach((c) => {
+          c.classList.remove('bg-primary', 'text-surface', 'shadow-sm');
+          c.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+
+        chip.classList.add('bg-primary', 'text-surface', 'shadow-sm');
+        chip.classList.remove('bg-surface-container', 'text-on-surface-variant');
+
+        activeCategory = chip.getAttribute('data-category');
+        updateCatalogDisplay();
+      });
+    });
+
+    // -------------------------------------------------------------------------
+    // 5. Product Catalog Real-time Sorting
+    // -------------------------------------------------------------------------
+    const sortSelect = document.getElementById('sort-select');
+    const productGrid = document.getElementById('product-grid');
+
+    if (sortSelect && productGrid) {
+      sortSelect.addEventListener('change', () => {
+        const sortValue = sortSelect.value;
+        const cardsArray = Array.from(productCards);
+
+        cardsArray.sort((a, b) => {
+          if (sortValue === 'price-asc') {
+            return parseFloat(a.dataset.price) - parseFloat(b.dataset.price);
+          } else if (sortValue === 'price-desc') {
+            return parseFloat(b.dataset.price) - parseFloat(a.dataset.price);
+          } else if (sortValue === 'name-asc') {
+            return a.dataset.name.localeCompare(b.dataset.name);
+          } else {
+            // 'featured'
+            return parseInt(a.dataset.featured) - parseInt(b.dataset.featured);
+          }
+        });
+
+        cardsArray.forEach((card) => productGrid.appendChild(card));
+      });
+    }
+
+    // -------------------------------------------------------------------------
+    // 6. Smooth Back to Top
+    // -------------------------------------------------------------------------
+    const backToTopBtn = document.getElementById('back-to-top-btn');
+    if (backToTopBtn) {
+      backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    // -------------------------------------------------------------------------
+    // 7. Footer Newsletter Submission
+    // -------------------------------------------------------------------------
+    const newsletterForm = document.getElementById('newsletter-form');
+    const newsletterContainer = document.getElementById('newsletter-container');
+
+    if (newsletterForm && newsletterContainer) {
+      newsletterForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const input = document.getElementById('newsletter-email');
+        if (input && input.checkValidity()) {
+          newsletterContainer.innerHTML = `
+            <div class="p-4 rounded-xl bg-secondary-fixed text-on-secondary-fixed text-body-md font-medium flex items-center space-x-2 animate-fadeIn">
+              <span class="material-symbols-outlined text-[20px]">check_circle</span>
+              <span>Thank you for subscribing to Studio Dispatch.</span>
+            </div>
+          `;
+        }
+      });
+    }
+  });
+</script>
+</body></html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>crema. — Futures &amp; Kiln Research</title>
+<!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS with custom configuration -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed": "#1b1b1c",
+            "tertiary": "#050503",
+            "outline-variant": "#c4c7c7",
+            "on-secondary-container": "#79512a",
+            "on-secondary": "#ffffff",
+            "surface-tint": "#5f5e5e",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-tertiary-fixed": "#1d1b18",
+            "outline": "#747878",
+            "background": "#faf9f7",
+            "secondary-container": "#fdc796",
+            "on-primary": "#ffffff",
+            "inverse-on-surface": "#f1f1ef",
+            "surface-container": "#efeeec",
+            "on-background": "#1a1c1b",
+            "primary-fixed": "#e5e2e1",
+            "inverse-primary": "#c8c6c5",
+            "surface": "#faf9f7",
+            "on-tertiary-container": "#898580",
+            "surface-container-high": "#e9e8e6",
+            "surface-dim": "#dadad8",
+            "on-surface-variant": "#444748",
+            "primary-container": "#1e1e1e",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#ffdcbf",
+            "surface-variant": "#e3e2e0",
+            "tertiary-fixed": "#e7e2dc",
+            "on-primary-container": "#878585",
+            "on-primary-fixed-variant": "#474746",
+            "on-surface": "#1a1c1b",
+            "error": "#ba1a1a",
+            "tertiary-fixed-dim": "#cac6c0",
+            "primary-fixed-dim": "#c8c6c5",
+            "on-error-container": "#93000a",
+            "surface-container-low": "#f4f3f1",
+            "on-secondary-fixed": "#2d1600",
+            "on-secondary-fixed-variant": "#633f19",
+            "on-tertiary-fixed-variant": "#494642",
+            "secondary": "#7e562e",
+            "surface-bright": "#faf9f7",
+            "surface-container-highest": "#e3e2e0",
+            "tertiary-container": "#1f1e1a",
+            "inverse-surface": "#2f3130",
+            "secondary-fixed-dim": "#f1bc8c",
+            "primary": "#040505",
+            "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "1rem",
+            "margin": "3rem",
+            "space-xl": "4rem",
+            "gutter": "1.5rem",
+            "space-lg": "2.5rem",
+            "space-xs": "0.5rem",
+            "margin-mobile": "1.25rem",
+            "space-md": "1.5rem",
+            "gutter-mobile": "1rem"
+          },
+          "fontFamily": {
+            "body-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Playfair Display"],
+            "title-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Playfair Display"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "display-hero-mobile": ["Playfair Display"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "display-hero": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "500" }],
+            "title-md": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "500" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-background text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed min-h-screen flex flex-col justify-between">
+<!-- 1. HEADER / NAVIGATION (Shared Component: TopNavBar with Futures Active) -->
+<header class="sticky top-0 z-50 w-full bg-surface/85 backdrop-blur-md border-b border-surface-container-high shadow-sm">
+<div class="max-w-[1360px] mx-auto px-6 md:px-12 h-20 flex items-center justify-between"><!-- Brand Wordmark (Left) -->
+<div class="flex items-center flex-1">
+<a class="font-headline-md text-headline-md tracking-wider lowercase text-primary hover:text-secondary transition-colors duration-200" href="#">crema.</a>
+</div>
+<!-- Centered Navigation Links (Center) -->
+<nav class="hidden md:flex items-center justify-center gap-10 flex-1">
+<a class="text-label-md font-label-md tracking-widest uppercase text-on-surface-variant hover:text-secondary transition-colors duration-200 pb-1" href="#">
+          Home
+        </a>
+<a class="text-label-md font-label-md tracking-widest uppercase text-on-surface-variant hover:text-secondary transition-colors duration-200 pb-1" href="#">
+          Shop
+        </a>
+<!-- ACTIVE LINK: Futures -->
+<a class="text-label-md font-label-md tracking-widest uppercase text-primary font-semibold border-b-2 border-primary pb-1" href="#">
+          Futures
+        </a>
+<a class="text-label-md font-label-md tracking-widest uppercase text-on-surface-variant hover:text-secondary transition-colors duration-200 pb-1" href="#">
+          About
+        </a>
+</nav>
+<!-- Trailing Action Icons (Right) -->
+<div class="flex items-center justify-end gap-6 flex-1">
+<button aria-label="Search" class="text-primary hover:text-secondary transition-all duration-200 active:scale-95 flex items-center" type="button">
+<span class="material-symbols-outlined text-[22px]">search</span>
+</button>
+<button aria-label="Account" class="text-primary hover:text-secondary transition-all duration-200 active:scale-95 flex items-center" type="button">
+<span class="material-symbols-outlined text-[22px]">account_circle</span>
+</button>
+<button aria-label="Cart Bag" class="text-primary hover:text-secondary transition-all duration-200 active:scale-95 relative flex items-center" type="button">
+<span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+<span class="absolute -top-1.5 -right-2 w-4 h-4 bg-primary text-surface-container-lowest text-[10px] font-medium rounded-full flex items-center justify-center">0</span>
+</button>
+</div></div>
+</header>
+<main class="w-full flex-grow">
+<!-- SUB-NAV / BREADCRUMB -->
+<div class="max-w-[1360px] mx-auto px-6 md:px-12 pt-8 pb-4">
+<div class="flex items-center gap-2 text-label-sm font-label-sm tracking-widest uppercase text-on-tertiary-container"><a class="hover:text-primary transition-colors" href="#">ATELIER</a><span class="">/</span><span class="text-secondary font-medium">CERAMIC RESEARCH &amp; FUTURE RELEASES</span></div>
+</div>
+<!-- 2. HERO SECTION -->
+<section class="max-w-[1360px] mx-auto px-6 md:px-12 py-10 md:py-16">
+<div class="relative w-full rounded-2xl bg-surface-container-low border border-surface-container-high px-8 py-16 md:px-20 md:py-24 overflow-hidden flex flex-col items-center text-center"><!-- Background Image -->
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGHt1MztXv5Esnv-INVEAT7LtPZWi3EIIAsPov9BU9QHTWbKZeySFgFC4G6jEnJZLAJpWZZi_YomZ_tkSXntSpaK_ehgGaGP0E2ZGN55q3z3f-3V3zCyj_2qIBE3i18b4fC_snmKiq9EIQG9Atw5s8nSVcJiWin5nQfsN0NhZTvbaoEfsM8F3DyAwpanhHd9fKh30CParLLoE14zy2F9gnFffLMwQaebu4vAQHYN4" alt="Four handcrafted ceramic cups resting horizontally on a green knit sweater" class="absolute inset-0 w-full h-full object-cover rounded-2xl">
+<!-- Editorial Shading Overlay -->
+<div class="absolute inset-0 bg-primary/45 backdrop-blur-[2px]"></div>
+<!-- Hero Content -->
+<div class="relative z-10 max-w-3xl flex flex-col items-center">
+  <span class="inline-block px-4 py-1.5 rounded-full bg-surface/85 backdrop-blur-sm border border-surface-container-high text-label-sm font-label-sm uppercase tracking-widest text-secondary mb-6">ATELIER ARCHIVE · FORTHCOMING COLLECTIONS</span>
+  <h1 class="font-display-hero text-3xl sm:text-5xl md:text-display-hero text-on-primary tracking-tight mb-6">The Futures Kiln: Tomorrow’s Vessels, Rooted in Earth &amp; Fire.</h1>
+  <p class="font-body-lg text-body-lg text-surface-container-high max-w-2xl mb-10">A dialogue between tactile stoneware, natural mineral glazes, and slow wheel throwing. We develop heirloom ceramic vessels designed to elevate daily coffee and tea rituals.</p>
+  <div class="flex flex-wrap items-center justify-center gap-4">
+    <a class="h-12 px-8 rounded-full bg-surface text-primary hover:bg-secondary hover:text-on-secondary text-label-md font-label-md tracking-wider uppercase inline-flex items-center justify-center transition-colors duration-200 font-medium" href="#pipeline">EXPLORE ATELIER ARCHIVE</a>
+    <a class="h-12 px-8 rounded-full bg-surface/85 backdrop-blur-sm text-on-surface text-label-md font-label-md tracking-wider uppercase inline-flex items-center justify-center hover:bg-surface-variant border border-surface-container-high transition-colors duration-200 font-medium" href="#access">JOIN COLLECTOR PRE-ORDER</a>
+  </div>
+</div></div>
+</section>
+<!-- 3. 4-PILLAR GRID / VALUE METRICS -->
+<section class="max-w-[1360px] mx-auto px-6 md:px-12 py-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:grid-cols-2"><div class="p-8 rounded-xl bg-surface-container-lowest border border-surface-container-high flex flex-col justify-between hover:shadow-sm transition-shadow"><div><div class="flex items-center justify-between mb-8"><span class="font-headline-sm text-headline-sm text-secondary italic">01</span><span class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-secondary"><span class="material-symbols-outlined text-[18px]">terrain</span></span></div><h2 class="font-title-md text-title-md text-primary mb-3">Single-Source Stoneware</h2><p class="font-body-md text-body-md text-on-surface-variant">Dense high-fire clay sourced from local Iberian quarries, hand-wedged for tactile weight and natural heat retention.</p></div><div class="pt-6 mt-6 border-t border-surface-container-high"><span class="text-label-sm font-label-sm uppercase tracking-wider text-secondary">100% NATURAL CLAY</span></div></div><div class="p-8 rounded-xl bg-surface-container-lowest border border-surface-container-high flex flex-col justify-between hover:shadow-sm transition-shadow"><div><div class="flex items-center justify-between mb-8"><span class="font-headline-sm text-headline-sm text-secondary italic">02</span><span class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-secondary"><span class="material-symbols-outlined text-[18px]">palette</span></span></div><h2 class="font-title-md text-title-md text-primary mb-3">Lead-Free Mineral Glazes</h2><p class="font-body-md text-body-md text-on-surface-variant">Food-safe satin and gloss slips compounded with wood ash and iron oxides, cured without toxic additives.</p></div><div class="pt-6 mt-6 border-t border-surface-container-high"><span class="text-label-sm font-label-sm uppercase tracking-wider text-secondary">NON-TOXIC CERAMIC</span></div></div><div class="p-8 rounded-xl bg-surface-container-lowest border border-surface-container-high flex flex-col justify-between hover:shadow-sm transition-shadow"><div><div class="flex items-center justify-between mb-8"><span class="font-headline-sm text-headline-sm text-secondary italic">03</span><span class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-secondary"><span class="material-symbols-outlined text-[18px]">local_fire_department</span></span></div><h2 class="font-title-md text-title-md text-primary mb-3">Slow Wood &amp; Electric Firing</h2><p class="font-body-md text-body-md text-on-surface-variant">Kiln cycles fired up to 1280°C ensuring vitrification, thermal shock durability, and microwave/dishwasher resilience.</p></div><div class="pt-6 mt-6 border-t border-surface-container-high"><span class="text-label-sm font-label-sm uppercase tracking-wider text-secondary">CONE 10 VITRIFIED</span></div></div><div class="p-8 rounded-xl bg-surface-container-lowest border border-surface-container-high flex flex-col justify-between hover:shadow-sm transition-shadow"><div><div class="flex items-center justify-between mb-8"><span class="font-headline-sm text-headline-sm text-secondary italic">04</span><span class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-secondary"><span class="material-symbols-outlined text-[18px]">touch_app</span></span></div><h2 class="font-title-md text-title-md text-primary mb-3">Tactile Ergonomics</h2><p class="font-body-md text-body-md text-on-surface-variant">Tested rim tapers and pulled handles calibrated specifically for thumb rest and morning pour rituals.</p></div><div class="pt-6 mt-6 border-t border-surface-container-high"><span class="text-label-sm font-label-sm uppercase tracking-wider text-secondary">FOOD SAFE VERIFIED</span></div></div></div>
+</section>
+<!-- 4. 3 UPCOMING FORMULATIONS / DROPS (PIPELINE) -->
+<section class="max-w-[1360px] mx-auto px-6 md:px-12 py-16" id="pipeline">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12"><div><span class="text-label-sm font-label-sm uppercase tracking-widest text-secondary block mb-2">Studio Ledger</span><h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">In the Kiln: Next Small Batches</h2></div><p class="font-body-md text-body-md text-on-surface-variant max-w-md mt-4 md:mt-0">Limited editions currently curing, bisque fired, or undergoing thermal shock testing.</p></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:grid-cols-2"><div class="group bg-surface-container-lowest rounded-2xl p-5 border border-surface-container-high flex flex-col justify-between transition-all duration-300 hover:shadow-sm"><div><div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-low mb-6"><img alt="Crush gloss cup hand-pinched earthy tumbler" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOBlsLAfbmGFgJEPBUbRipSszR685KXNhcXf_tEyvDpJbgh4BtQDz380czE76nSEm86nKE-ub8ki36c2RlWW8EP-Eggw0sl2DPz6yCAqir-saBKI0KBjEBrZ9-SJx5ixeY9qa--Sf_cuDkcpt00kGknUzO9pLd-CEBd0ts4LGIfqEZYsaUFu9uIQdDsl6OTvPFpQ3dkmNnQHKKv0hvR0JWpfPJu5ZjmJvJAJKc3iwjHrrg6pduYtdI"><div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full border border-surface-container-high"><span class="text-label-sm font-label-sm uppercase tracking-wider text-primary">STAGE: FINAL GLAZING</span></div></div><div class="space-y-2 mb-6"><span class="text-label-sm font-label-sm uppercase tracking-widest text-secondary block">EXPECTED AUTUMN</span><h3 class="font-title-md text-title-md text-primary">Crush Stoneware Tumbler</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Hand-pinched earthy tumbler with warm ochre iron slip and organic textured grip.</p></div></div><div class="pt-4 border-t border-surface-container-high flex items-center justify-between"><span class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant">240ML · ESPRESSO &amp; FLAT WHITE</span><button class="h-10 px-5 rounded-full bg-primary-container text-surface text-label-sm font-label-sm uppercase tracking-wider inline-flex items-center gap-1 hover:bg-secondary transition-colors duration-200" type="button"><span class="">Notify Me</span><span class="material-symbols-outlined text-[14px]">arrow_forward</span></button></div></div><div class="group bg-surface-container-lowest rounded-2xl p-5 border border-surface-container-high flex flex-col justify-between transition-all duration-300 hover:shadow-sm"><div><div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-low mb-6"><img alt="Choco Stripes Studio Mug hand-painted ceramic" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTFXwC-6Hy_je415eIQOSujI3dcTJUF5S6yt00_JvnUdL1ffbwn_E9gVydT8aAVYOSzVTpG2DNMOJ5fg4qspPN3XDLgtdnpvbdqgTKzbeNU_gWpsJaD1NOsS4bMalAEhXX0iHGe4brEbOLBZdl-8aeuDcPTQDwBld-aGYF0YyWvdY9Q_VOWTgGFTjDai8tNoo_sWZkfnriSgl6Ngh3uLqbWG9E5CYSmIVmeIBXA6LIOyIvf0L_MBL2"><div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full border border-surface-container-high"><span class="text-label-sm font-label-sm uppercase tracking-wider text-primary">STAGE: DRYING &amp; BISQUE</span></div></div><div class="space-y-2 mb-6"><span class="text-label-sm font-label-sm uppercase tracking-widest text-secondary block">EXPECTED WINTER</span><h3 class="font-title-md text-title-md text-primary">Choco Stripes Studio Mug</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Hand-thrown stoneware mug finished with vertical chocolate slip stripes and an oversized ergonomic loop handle.</p></div></div><div class="pt-4 border-t border-surface-container-high flex items-center justify-between"><span class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant">300ML · DRIP &amp; LATTE</span><button class="h-10 px-5 rounded-full bg-primary-container text-surface text-label-sm font-label-sm uppercase tracking-wider inline-flex items-center gap-1 hover:bg-secondary transition-colors duration-200" type="button"><span class="">Notify Me</span><span class="material-symbols-outlined text-[14px]">arrow_forward</span></button></div></div><div class="group bg-surface-container-lowest rounded-2xl p-5 border border-surface-container-high flex flex-col justify-between transition-all duration-300 hover:shadow-sm"><div><div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-low mb-6"><img alt="Carnival Striped handmade ceramic cappuccino mugs" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5wGEwwRM99uwEXk1GYP_dhkkBAOgD-DXFz-VYgOJkNG45RFcMKpFw2mXQqBozI3bSNPi2El58PQNCivk-_oaPJYlXoCDcsI4i5KTBGv5wJoNbICT13i-6ofYm1E6NE8EKBQe5Y1gSmFL6bqK0UPg9xYZ4fAcYC8yncwFksvQmRzeoRQONpAdzmedvWl6e-O8jgYlnp_AfoX_w8S4XcEp5z5wnEe2dAL2WFqyU11gwA6kFhvPGQl_8"><div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full border border-surface-container-high"><span class="text-label-sm font-label-sm uppercase tracking-wider text-primary">STAGE: PROTOTYPING</span></div></div><div class="space-y-2 mb-6"><span class="text-label-sm font-label-sm uppercase tracking-widest text-secondary block">EXPECTED SPRING</span><h3 class="font-title-md text-title-md text-primary">Carnival Striped Cappuccino Pair</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Vibrant hand-painted terracotta slip stripes with flared rim for silky milk pouring.</p></div></div><div class="pt-4 border-t border-surface-container-high flex items-center justify-between"><span class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant">220ML · CAPPUCCINO</span><button class="h-10 px-5 rounded-full bg-primary-container text-surface text-label-sm font-label-sm uppercase tracking-wider inline-flex items-center gap-1 hover:bg-secondary transition-colors duration-200" type="button"><span class="">Notify Me</span><span class="material-symbols-outlined text-[14px]">arrow_forward</span></button></div></div></div>
+</section>
+<!-- 5. TWO ALTERNATING EDITORIAL DEEP-DIVE BLOCKS (50/50) -->
+<section class="max-w-[1360px] mx-auto px-6 md:px-12 py-16 space-y-24"><div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center"><div class="relative w-full aspect-[4/3] lg:aspect-square rounded-2xl overflow-hidden bg-surface-container-low border border-surface-container-high"><img alt="Artisan throwing clay vessel on potter's wheel in atelier" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL_w-OM0r3QaxlrktLGETF2p-1P9T2nR8Xec1lF7Qm-dGEFKtWaRJ-dYsv6DMZ3tx5D_lNpucxx2v_9zzK3CXK33urnn4UOt90DuahpPshHdkblcFrQH4kG24-2aro1_-Thay6XEUCbQlIg7BHKU0Ou79BPrTU3QB8pMnw170BP8g5pVErHcZaFwCbA8KGVPhEHV7J-V4D2W5pwEaDBYTFZ-xNWe691VeBFrSqVogLpw_VTF4XwZWw"><div class="absolute bottom-6 left-6 px-4 py-2 bg-surface/85 backdrop-blur-sm rounded-lg border border-surface-container-high"><span class="text-label-sm font-label-sm uppercase tracking-widest text-primary">BARCELONA ATELIER KILN</span></div></div><div class="space-y-6 lg:pl-6"><span class="text-label-md font-label-md uppercase tracking-widest text-secondary font-semibold">INITIATIVE 01</span><h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">High-Fire Thermal Vitrification</h2><p class="font-body-lg text-body-lg text-on-surface-variant">Every crema cup is fired to cone 10 temperatures, melting raw quartz and silica directly into impermeable stone. This guarantees your coffee stays hot longer without staining porous clay walls.</p><div class="space-y-4 pt-2"><div class="flex items-start gap-4"><span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">check_circle</span><div><h4 class="font-title-md text-body-md font-semibold text-primary">Dense Thermal Mass</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Keeps espresso crema and latte foam at ideal drinking temperature.</p></div></div><div class="flex items-start gap-4"><span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">check_circle</span><div><h4 class="font-title-md text-body-md font-semibold text-primary">Food-Safe Food Tested</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Certified lead-free and cadmium-free glazes under EU tableware directives.</p></div></div><div class="flex items-start gap-4"><span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">check_circle</span><div><h4 class="font-title-md text-body-md font-semibold text-primary">Zero Water Waste</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Slurry runoff filtered and re-wedged back into production clay body.</p></div></div></div></div></div><div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center"><div class="space-y-6 lg:pr-6 order-2 lg:order-1"><span class="text-label-md font-label-md uppercase tracking-widest text-secondary font-semibold">INITIATIVE 02</span><h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Local Clays &amp; Renewable Studio Energy</h2><p class="font-body-lg text-body-lg text-on-surface-variant">Ceramics connect directly with geological matter. We partner exclusively with regional pits to source feldspar and ball clay with zero overseas air freight.</p><div class="space-y-4 pt-2"><div class="flex items-start gap-4"><span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">check_circle</span><div><h4 class="font-title-md text-body-md font-semibold text-primary">Solar-Powered Electric Kilns</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Programmed firings powered by workshop photovoltaic arrays.</p></div></div><div class="flex items-start gap-4"><span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">check_circle</span><div><h4 class="font-title-md text-body-md font-semibold text-primary">Biodegradable Pulp Packaging</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Recycled molded unbleached fiber nests and zero plastic bubble wrap.</p></div></div><div class="flex items-start gap-4"><span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">check_circle</span><div><h4 class="font-title-md text-body-md font-semibold text-primary">Lifetime Craft Guarantee</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Damaged pieces collected for ceramic aggregate recycling.</p></div></div></div></div><div class="relative w-full aspect-[4/3] lg:aspect-square rounded-2xl overflow-hidden bg-surface-container-low border border-surface-container-high order-1 lg:order-2"><img alt="Handcrafted cup collection in varied ceramic glazes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIjp2j1aRmlCc4rrfDheF0Om5huhuVFFbdL7m3VNcPtsAVKeya1-Lb6fRLfCBK0La7HUHWOQ_7GJ4ZIMvrSIRAHBFh3HwWH1BTkdGmAYOknrlxDkI67oObIS8qMnhR5BoYJAvBTeNsjRULHlcdQ1Gxm2-OF8Qd3Vxo2dAz5Crw9KScdXbOOhxwjpnSOhGpvDQ33nQ5YYgdYDnfFraA5k9EMstyprbU0JOGr3yDpXJ50KiPLf1LQULP"><div class="absolute bottom-6 right-6 px-4 py-2 bg-surface/85 backdrop-blur-sm rounded-lg border border-surface-container-high"><span class="text-label-sm font-label-sm uppercase tracking-widest text-primary">STUDIO CUP COLLECTION</span></div></div></div></section>
+<!-- 6. PRE-FOOTER FULL-WIDTH PANORAMIC BANNER -->
+<section class="w-full py-16" id="access">
+<div class="max-w-[1360px] mx-auto px-6 md:px-12">
+<div class="relative w-full min-h-[380px] rounded-3xl overflow-hidden flex items-center justify-center border border-surface-container-high">
+<!-- Background Image -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Panoramic tranquil landscape of rolling misty alpine meadows with wild chamomile flowers in morning dew, subdued warm earth tones, serene luxurious fine art composition." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDzwCqwnzuTRx8lbRCEGnk5pfcPJOMqAbzZcSQ8q4O05hwrPT24056h5oti5LNI9pW9uIzf9MJh42cb4_L26fo7_PP9V4zxgfsjTryY_3AlYPJXPAyIP1eOcQLgUBFFBiNbmhERe2NbHhEoJu8pVmojHNEkJb7h0EmuFD1r0iDmepc_CIOHeMkfJiyJptVUJLjrA-WAFgQhxciv57rMMYINjHiTi5UFrMFHnhT5K_bKQ-WesceohSwB&quot;);"></div>
+<!-- Editorial Shading Overlay -->
+<div class="absolute inset-0 bg-primary/45 backdrop-blur-[2px]"></div>
+<!-- Content Card / Overlay -->
+<div class="relative z-10 flex flex-col items-center justify-center text-center px-6 py-12 max-w-2xl mx-auto"><span class="text-label-sm font-label-sm uppercase tracking-widest text-surface-container-high font-medium block mb-3">LIMITED KILN ALLOCATION</span><h2 class="font-headline-lg text-3xl sm:text-4xl md:text-display-hero text-on-primary font-normal leading-tight tracking-tight mb-4">Objects shaped to hold silence and warmth.</h2><p class="font-body-md text-body-md text-surface-container-high/90 max-w-xl mx-auto mb-8 font-light">Join the crema Studio Dispatch. Members receive early access to seasonal kiln drops 24 hours prior to public release.</p><a class="h-12 px-8 rounded-full bg-surface-container-lowest text-primary hover:bg-surface-container-high transition-all text-label-md font-label-md uppercase tracking-wider inline-flex items-center justify-center font-medium shadow-sm" href="#">Explore the collection</a></div>
+</div>
+</div>
+</section>
+</main>
+<!-- 7. UNIFIED GLOBAL FOOTER (Shared Component: Footer) -->
+<footer class="w-full bg-surface-container-low border-t border-surface-container-high"><div class="max-w-[1360px] mx-auto px-6 md:px-12 pt-16 pb-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12 pb-16 border-b border-surface-container-high"><div class="lg:col-span-2 space-y-6"><a class="font-headline-lg text-headline-lg font-serif lowercase text-primary block" href="#">crema.</a><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Tactile living objects and slow ritual ceramics. Hand-thrown and small-batch finished in Europe.</p><div class="pt-2"><span class="text-label-sm font-label-sm uppercase tracking-widest text-primary block mb-3">Studio Dispatch</span><form class="flex items-center gap-2 mb-2"><input class="h-10 px-4 rounded-full bg-surface-container-lowest border border-surface-container-high text-body-sm text-primary placeholder-outline focus:outline-none focus:border-secondary w-full max-w-[240px]" placeholder="Enter your email address" type="email"><button class="h-10 px-4 rounded-full bg-primary-container text-surface text-label-sm font-label-sm uppercase tracking-wider hover:bg-secondary transition-colors duration-200" type="submit">Join</button></form><span class="text-[10px] tracking-wider uppercase text-on-surface-variant/80 font-medium">SMALL BATCH ONLY • NO SPAM EVER</span></div></div><div class="space-y-4"><h4 class="text-label-sm font-label-sm tracking-widest uppercase text-primary font-semibold">Collections</h4><ul class="space-y-2.5 text-body-sm font-body-sm"><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Mugs &amp; Drinkware</a></li><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Stripes &amp; Checkers</a></li><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Stackable Sets</a></li><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Studio Tumblers</a></li></ul></div><div class="space-y-4"><h4 class="text-label-sm font-label-sm tracking-widest uppercase text-primary font-semibold">Client Care</h4><ul class="space-y-2.5 text-body-sm font-body-sm"><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">FAQ</a></li><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Order Inquiries</a></li><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Shipping &amp; Breakage</a></li><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Ceramic Care Guide</a></li></ul></div><div class="space-y-4"><h4 class="text-label-sm font-label-sm tracking-widest uppercase text-primary font-semibold">The Studio</h4><ul class="space-y-2.5 text-body-sm font-body-sm"><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Our Philosophy</a></li><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Kiln &amp; Glaze Craft</a></li><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Sustainability</a></li><li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Artisan Journal</a></li></ul></div><div class="space-y-4"><h4 class="text-label-sm font-label-sm tracking-widest uppercase text-primary font-semibold">Region</h4><div class="space-y-3"><div class="flex items-center gap-2 text-body-sm text-primary font-medium"><span class="material-symbols-outlined text-[18px] text-secondary">public</span><span class="">Europe (EUR €)</span></div><p class="text-body-sm text-on-surface-variant">Duties included at checkout</p></div></div></div><div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 CREMA Living Objects. All rights reserved. Tactile living ceramics hand-thrown with intention.</p><div class="flex flex-wrap justify-center sm:justify-end items-center gap-6 text-label-sm font-label-sm tracking-widest uppercase"><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Terms of Service</a><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Privacy Policy</a><a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Accessibility</a></div></div></div></footer>
+
+
+
+
+
+
+
+
+
+
+
+
+</body></html>

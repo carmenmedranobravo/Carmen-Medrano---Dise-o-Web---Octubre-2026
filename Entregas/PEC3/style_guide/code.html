@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CREMA - STYLE GUIDE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'crema-bg': '#faf9f7',
+            'crema-surface': '#f4f3f1',
+            'crema-card': '#ffffff',
+            'crema-text': '#1e1e1e',
+            'crema-muted': '#716d68',
+            'crema-border': '#e6e3df',
+            'crema-dark': '#191919',
+            'crema-accent': '#a3704c',
+            'crema-green': '#324036',
+            'crema-green-muted': '#243028'
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #faf9f7;
+      color: #1e1e1e;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      margin: 0;
+      padding: 0;
+    }
+    .font-editorial {
+      font-family: 'Newsreader', 'Playfair Display', serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body class="w-[1440px] mx-auto bg-[#faf9f7] text-[#1e1e1e] flex flex-col min-h-screen border-x border-[#e6e3df]/60 shadow-2xl antialiased">
+
+  <!-- ================= TOP HEADER (Unified crema format) ================= -->
+  <header class="sticky top-0 z-50 w-full bg-[#faf9f7]/90 backdrop-blur-md border-b border-[#e6e3df]">
+    <div class="max-w-[1360px] mx-auto px-10 h-20 flex items-center justify-between">
+      <!-- Left: Brand Wordmark -->
+      <a href="#" class="font-editorial text-[28px] font-medium tracking-tight text-[#1e1e1e] lowercase hover:opacity-80 transition-opacity">
+        crema.
+      </a>
+
+      <!-- Center: Centered Navigation -->
+      <nav class="flex items-center space-x-10 text-[13px] tracking-[0.14em] uppercase font-medium">
+        <a href="#" class="text-[#716d68] hover:text-[#1e1e1e] transition-colors pb-1">Home</a>
+        <a href="#" class="text-[#716d68] hover:text-[#1e1e1e] transition-colors pb-1">Shop</a>
+        <a href="#" class="text-[#716d68] hover:text-[#1e1e1e] transition-colors pb-1">Futures</a>
+        <a href="#" class="text-[#716d68] hover:text-[#1e1e1e] transition-colors pb-1">About</a>
+        <span class="text-[#1e1e1e] border-b-2 border-[#1e1e1e] pb-1 font-semibold">Style Guide</span>
+      </nav>
+
+      <!-- Right: Icons & Cart counter -->
+      <div class="flex items-center space-x-6 text-[#1e1e1e]">
+        <button class="hover:text-[#a3704c] transition-colors" title="Search">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </button>
+        <button class="hover:text-[#a3704c] transition-colors" title="Account">
+          <span class="material-symbols-outlined text-[20px]">person</span>
+        </button>
+        <button class="flex items-center hover:text-[#a3704c] transition-colors relative" title="Bag">
+          <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+          <span class="ml-1 text-[11px] font-semibold bg-[#1e1e1e] text-white rounded-full w-4 h-4 flex items-center justify-center text-[10px] leading-none">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO INTRO ================= -->
+  <section class="max-w-[1360px] mx-auto px-10 pt-16 pb-12 border-b border-[#e6e3df]">
+    <div class="flex items-center justify-between pb-6 border-b border-[#e6e3df]/60 mb-8">
+      <span class="text-[11px] tracking-[0.2em] uppercase font-semibold text-[#a3704c]">Design Specification & System Reference · 1440px</span>
+      <span class="text-[11px] tracking-[0.16em] uppercase text-[#716d68]">Brand Ecosystem: CREMA Living Objects · 6 Pages Standard</span>
+    </div>
+    <div class="max-w-4xl">
+      <h1 class="font-editorial text-[56px] leading-[1.08] font-normal text-[#1e1e1e] tracking-tight mb-5">
+        The Crema Design System
+      </h1>
+      <p class="text-[17px] text-[#716d68] font-light leading-relaxed">
+        A tactile, warm editorial design architecture developed for handmade pottery, artisanal ceramics, and slow coffee & tea rituals. Built directly from the foundational code of the six live platform screens: <strong class="text-[#1e1e1e] font-medium">HOME, SHOP, PDP, LOGIN, FUTURES</strong>, and <strong class="text-[#1e1e1e] font-medium">ABOUT</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= 01. BRAND IDENTITY ================= -->
+  <section class="max-w-[1360px] mx-auto px-10 py-16 border-b border-[#e6e3df]">
+    <div class="flex items-center justify-between mb-10">
+      <div>
+        <span class="text-[11px] tracking-[0.2em] uppercase font-bold text-[#a3704c]">01</span>
+        <h2 class="font-editorial text-[34px] font-normal text-[#1e1e1e] tracking-tight">Brand Identity & Philosophy</h2>
+      </div>
+      <span class="text-[12px] uppercase tracking-[0.14em] text-[#716d68]">Core Visual Principles</span>
+    </div>
+
+    <div class="grid grid-cols-12 gap-8 items-stretch">
+      <!-- Wordmark Exhibition Box -->
+      <div class="col-span-5 bg-white border border-[#e6e3df] rounded-2xl p-10 flex flex-col justify-between shadow-sm">
+        <div>
+          <span class="text-[11px] tracking-[0.16em] uppercase font-semibold text-[#716d68] block mb-6">Primary Wordmark & Clear Space</span>
+          
+          <!-- Clear space demo frame -->
+          <div class="relative border border-dashed border-[#a3704c]/40 bg-[#faf9f7] rounded-xl p-12 flex items-center justify-center mb-6">
+            <span class="absolute top-2 left-3 text-[10px] font-mono text-[#a3704c]">Clearspace (X = 24px)</span>
+            <span class="font-editorial text-[56px] font-normal tracking-tight text-[#1e1e1e] select-none lowercase">
+              crema.
+            </span>
+          </div>
+
+          <p class="text-[13px] text-[#716d68] leading-relaxed">
+            The wordmark is strictly lowercase, ending with an intentional terminal period. Rendered in Newsreader / Playfair Display editorial serif with natural optical kerning. It expresses humility, tactile earthiness, and slow living.
+          </p>
+        </div>
+
+        <div class="pt-6 border-t border-[#e6e3df] flex items-center justify-between text-[11px] text-[#716d68]">
+          <span>Appears in: Header, Pre-footer, Footer</span>
+          <span class="font-medium text-[#1e1e1e]">Minimum width: 84px</span>
+        </div>
+      </div>
+
+      <!-- Mood & Craft Pillars (Ceramics & Rituals) -->
+      <div class="col-span-7 grid grid-cols-2 gap-4">
+        <!-- Card 1 -->
+        <div class="bg-[#f4f3f1] border border-[#e6e3df] rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-9 h-9 rounded-full bg-white border border-[#e6e3df] flex items-center justify-center mb-4 text-[#a3704c]">
+              <span class="material-symbols-outlined text-[18px]">temp_preferences_custom</span>
+            </div>
+            <h3 class="font-editorial text-[20px] font-normal text-[#1e1e1e] mb-2">Warm Tactility</h3>
+            <p class="text-[13px] text-[#716d68] leading-relaxed">
+              Soft linen whites (<span class="font-mono text-[#1e1e1e]">#faf9f7</span>), raw stone slips, and unglazed ceramic clay accents replace cold digital starkness with tactile studio warmth.
+            </p>
+          </div>
+          <span class="text-[10px] tracking-[0.16em] uppercase text-[#a3704c] font-semibold mt-4">Earth & Linen Bedrock</span>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-[#f4f3f1] border border-[#e6e3df] rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-9 h-9 rounded-full bg-white border border-[#e6e3df] flex items-center justify-center mb-4 text-[#a3704c]">
+              <span class="material-symbols-outlined text-[18px]">local_cafe</span>
+            </div>
+            <h3 class="font-editorial text-[20px] font-normal text-[#1e1e1e] mb-2">Slow Ritual Daily Care</h3>
+            <p class="text-[13px] text-[#716d68] leading-relaxed">
+              Designed around morning espresso pour, hand-pulled mug handles, ergonomic thumb rests, and the sensory quiet of holding warm stoneware.
+            </p>
+          </div>
+          <span class="text-[10px] tracking-[0.16em] uppercase text-[#a3704c] font-semibold mt-4">Morning Routine Centered</span>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-[#f4f3f1] border border-[#e6e3df] rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-9 h-9 rounded-full bg-white border border-[#e6e3df] flex items-center justify-center mb-4 text-[#a3704c]">
+              <span class="material-symbols-outlined text-[18px]">handyman</span>
+            </div>
+            <h3 class="font-editorial text-[20px] font-normal text-[#1e1e1e] mb-2">Artisan Authenticity</h3>
+            <p class="text-[13px] text-[#716d68] leading-relaxed">
+              Real pottery photography: Cone 10 vitrified firing (1280°C), hand-painted stripes, pinch pots, and single-source mineral slips without artificial renders.
+            </p>
+          </div>
+          <span class="text-[10px] tracking-[0.16em] uppercase text-[#a3704c] font-semibold mt-4">Kiln Proof & Provenance</span>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-[#f4f3f1] border border-[#e6e3df] rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-9 h-9 rounded-full bg-white border border-[#e6e3df] flex items-center justify-center mb-4 text-[#a3704c]">
+              <span class="material-symbols-outlined text-[18px]">verified</span>
+            </div>
+            <h3 class="font-editorial text-[20px] font-normal text-[#1e1e1e] mb-2">Food-Safe Honesty</h3>
+            <p class="text-[13px] text-[#716d68] leading-relaxed">
+              Clear technical disclosures: 100% lead-free glazes, microwave and dishwasher safe vitrified bodies, natural wood ash compounds.
+            </p>
+          </div>
+          <span class="text-[10px] tracking-[0.16em] uppercase text-[#a3704c] font-semibold mt-4">Verified Safe Craft</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 02. COLOR PALETTE ================= -->
+  <section class="max-w-[1360px] mx-auto px-10 py-16 border-b border-[#e6e3df]">
+    <div class="flex items-center justify-between mb-10">
+      <div>
+        <span class="text-[11px] tracking-[0.2em] uppercase font-bold text-[#a3704c]">02</span>
+        <h2 class="font-editorial text-[34px] font-normal text-[#1e1e1e] tracking-tight">Color Palette & Surface Swatches</h2>
+      </div>
+      <span class="text-[12px] uppercase tracking-[0.14em] text-[#716d68]">Extracted Live Tokens</span>
+    </div>
+
+    <!-- Swatch Cards Grid (8 Core Colors as Requested) -->
+    <div class="grid grid-cols-4 gap-6">
+      <!-- 1. Page Background -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="h-28 rounded-xl border border-[#e6e3df] bg-[#faf9f7] mb-4 flex items-end p-3 shadow-inner">
+            <span class="text-[11px] font-mono font-medium text-[#716d68]">#FAF9F7</span>
+          </div>
+          <h4 class="text-[14px] font-semibold text-[#1e1e1e]">Page Bedrock</h4>
+          <p class="text-[11px] uppercase tracking-wider text-[#a3704c] font-medium mb-2">bg-[#faf9f7]</p>
+          <p class="text-[12px] text-[#716d68] leading-snug">Main page canvas and backdrop. Warm linen off-white that prevents harsh glare.</p>
+        </div>
+        <span class="text-[10px] text-[#716d68] block mt-4 pt-3 border-t border-[#e6e3df]">Used in: Body, Header backdrop</span>
+      </div>
+
+      <!-- 2. Card / Surface -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="h-28 rounded-xl border border-[#e6e3df] bg-[#ffffff] mb-4 flex items-end p-3 shadow-inner">
+            <span class="text-[11px] font-mono font-medium text-[#716d68]">#FFFFFF / #F4F3F1</span>
+          </div>
+          <h4 class="text-[14px] font-semibold text-[#1e1e1e]">Surface & Card White</h4>
+          <p class="text-[11px] uppercase tracking-wider text-[#a3704c] font-medium mb-2">bg-white / bg-[#f4f3f1]</p>
+          <p class="text-[12px] text-[#716d68] leading-snug">Product cards, info modules, modal dialogs, and soft clay section separators.</p>
+        </div>
+        <span class="text-[10px] text-[#716d68] block mt-4 pt-3 border-t border-[#e6e3df]">Used in: Shop cards, PDP wrapper</span>
+      </div>
+
+      <!-- 3. Main Text -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="h-28 rounded-xl bg-[#1e1e1e] mb-4 flex items-end p-3">
+            <span class="text-[11px] font-mono font-medium text-white">#1E1E1E</span>
+          </div>
+          <h4 class="text-[14px] font-semibold text-[#1e1e1e]">Charcoal Dark Text</h4>
+          <p class="text-[11px] uppercase tracking-wider text-[#a3704c] font-medium mb-2">text-[#1e1e1e]</p>
+          <p class="text-[12px] text-[#716d68] leading-snug">High-contrast primary headlines, editorial serifs, active links, and prices.</p>
+        </div>
+        <span class="text-[10px] text-[#716d68] block mt-4 pt-3 border-t border-[#e6e3df]">Used in: Headlines, prices, icons</span>
+      </div>
+
+      <!-- 4. Secondary Gray Text -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="h-28 rounded-xl bg-[#716d68] mb-4 flex items-end p-3">
+            <span class="text-[11px] font-mono font-medium text-white">#716D68</span>
+          </div>
+          <h4 class="text-[14px] font-semibold text-[#1e1e1e]">Warm Mineral Gray</h4>
+          <p class="text-[11px] uppercase tracking-wider text-[#a3704c] font-medium mb-2">text-[#716d68]</p>
+          <p class="text-[12px] text-[#716d68] leading-snug">Supporting body copy, specs, inactive links, helper captions, and breadcrumbs.</p>
+        </div>
+        <span class="text-[10px] text-[#716d68] block mt-4 pt-3 border-t border-[#e6e3df]">Used in: Descriptions, meta labels</span>
+      </div>
+
+      <!-- 5. Borders & Dividers -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="h-28 rounded-xl bg-[#e6e3df] mb-4 flex items-end p-3">
+            <span class="text-[11px] font-mono font-medium text-[#1e1e1e]">#E6E3DF</span>
+          </div>
+          <h4 class="text-[14px] font-semibold text-[#1e1e1e]">Hairline Border</h4>
+          <p class="text-[11px] uppercase tracking-wider text-[#a3704c] font-medium mb-2">border-[#e6e3df]</p>
+          <p class="text-[12px] text-[#716d68] leading-snug">1px crisp separation lines for header, footer dividers, product cards and tables.</p>
+        </div>
+        <span class="text-[10px] text-[#716d68] block mt-4 pt-3 border-t border-[#e6e3df]">Used in: 1px dividers, card frames</span>
+      </div>
+
+      <!-- 6. Primary Dark Button -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="h-28 rounded-xl bg-[#191919] mb-4 flex items-end p-3">
+            <span class="text-[11px] font-mono font-medium text-white">#191919</span>
+          </div>
+          <h4 class="text-[14px] font-semibold text-[#1e1e1e]">Obsidian Button Dark</h4>
+          <p class="text-[11px] uppercase tracking-wider text-[#a3704c] font-medium mb-2">bg-[#191919]</p>
+          <p class="text-[12px] text-[#716d68] leading-snug">Primary action pill buttons ("Notify Me", "Add to Bag", newsletter submit).</p>
+        </div>
+        <span class="text-[10px] text-[#716d68] block mt-4 pt-3 border-t border-[#e6e3df]">Used in: Primary CTAs, add to cart</span>
+      </div>
+
+      <!-- 7. Accent / Terracotta Brown -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="h-28 rounded-xl bg-[#a3704c] mb-4 flex items-end p-3">
+            <span class="text-[11px] font-mono font-medium text-white">#A3704C</span>
+          </div>
+          <h4 class="text-[14px] font-semibold text-[#1e1e1e]">Terracotta Ochre</h4>
+          <p class="text-[11px] uppercase tracking-wider text-[#a3704c] font-medium mb-2">text / bg-[#a3704c]</p>
+          <p class="text-[12px] text-[#716d68] leading-snug">Ceramic glaze accent, badge micro-tags, hover glow, step numbers, and focus rings.</p>
+        </div>
+        <span class="text-[10px] text-[#716d68] block mt-4 pt-3 border-t border-[#e6e3df]">Used in: Tags, hover highlights, 01-04 labels</span>
+      </div>
+
+      <!-- 8. Dark Green (Futures Hero) -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="h-28 rounded-xl bg-[#324036] mb-4 flex items-end p-3">
+            <span class="text-[11px] font-mono font-medium text-white">#324036 / #243028</span>
+          </div>
+          <h4 class="text-[14px] font-semibold text-[#1e1e1e]">Kiln Moss Green</h4>
+          <p class="text-[11px] uppercase tracking-wider text-[#a3704c] font-medium mb-2">bg-[#324036]</p>
+          <p class="text-[12px] text-[#716d68] leading-snug">Atmospheric backdrop extracted from the FUTURES hero (warm woolen studio cardigan).</p>
+        </div>
+        <span class="text-[10px] text-[#716d68] block mt-4 pt-3 border-t border-[#e6e3df]">Used in: FUTURES hero image tone, tags</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03. TYPOGRAPHY ================= -->
+  <section class="max-w-[1360px] mx-auto px-10 py-16 border-b border-[#e6e3df]">
+    <div class="flex items-center justify-between mb-10">
+      <div>
+        <span class="text-[11px] tracking-[0.2em] uppercase font-bold text-[#a3704c]">03</span>
+        <h2 class="font-editorial text-[34px] font-normal text-[#1e1e1e] tracking-tight">Typography Architecture & Scale</h2>
+      </div>
+      <span class="text-[12px] uppercase tracking-[0.14em] text-[#716d68]">Newsreader / Playfair + Plus Jakarta Sans</span>
+    </div>
+
+    <!-- Typeface Pairings Overview -->
+    <div class="grid grid-cols-2 gap-8 mb-12">
+      <div class="bg-[#f4f3f1] border border-[#e6e3df] rounded-2xl p-8">
+        <span class="text-[11px] tracking-[0.2em] uppercase font-semibold text-[#a3704c] block mb-2">Editorial Serif (Headings)</span>
+        <h3 class="font-editorial text-[42px] leading-none text-[#1e1e1e] mb-4 font-normal">Newsreader / Playfair</h3>
+        <p class="text-[13px] text-[#716d68] leading-relaxed mb-4">
+          Utilized exclusively for titles, storytelling headers, quotes, and product names. Evokes high-end literary craft, European atelier traditions, and timeless physical presence.
+        </p>
+        <div class="font-editorial text-[22px] italic text-[#1e1e1e]">
+          "Objects shaped to hold silence and warmth."
+        </div>
+      </div>
+
+      <div class="bg-[#f4f3f1] border border-[#e6e3df] rounded-2xl p-8">
+        <span class="text-[11px] tracking-[0.2em] uppercase font-semibold text-[#a3704c] block mb-2">Functional Sans-Serif (Body & UI)</span>
+        <h3 class="font-sans text-[42px] leading-none text-[#1e1e1e] mb-4 font-normal tracking-tight">Plus Jakarta Sans</h3>
+        <p class="text-[13px] text-[#716d68] leading-relaxed mb-4">
+          Utilized for UI controls, navigation links, technical clay specifications, breadcrumbs, buttons, and form inputs. Crisp, neutral, and readable at micro scales.
+        </p>
+        <div class="font-sans text-[13px] font-medium tracking-[0.16em] uppercase text-[#1e1e1e]">
+          HAND-THROWN STONEWARE · CONE 10 VITRIFIED · 300ML
+        </div>
+      </div>
+    </div>
+
+    <!-- Full Typographic Scale Table -->
+    <div class="bg-white border border-[#e6e3df] rounded-2xl overflow-hidden shadow-sm">
+      <div class="px-8 py-5 bg-[#f4f3f1]/60 border-b border-[#e6e3df] grid grid-cols-12 text-[11px] tracking-[0.16em] uppercase font-bold text-[#716d68]">
+        <div class="col-span-3">Role / Tag</div>
+        <div class="col-span-2">Specs & Tracking</div>
+        <div class="col-span-7">Live Render Specimen (Ceramics & Drinkware Copy)</div>
+      </div>
+
+      <div class="divide-y divide-[#e6e3df]">
+        <!-- H1 -->
+        <div class="px-8 py-6 grid grid-cols-12 items-center">
+          <div class="col-span-3">
+            <span class="font-semibold text-[14px] text-[#1e1e1e] block">Display Hero H1</span>
+            <span class="text-[12px] text-[#716d68]">Hero banner headline</span>
+          </div>
+          <div class="col-span-2 text-[12px] font-mono text-[#716d68]">
+            56px / 1.1<br><span class="text-[#a3704c]">Newsreader Regular</span>
+          </div>
+          <div class="col-span-7">
+            <h1 class="font-editorial text-[50px] leading-[1.1] font-normal text-[#1e1e1e]">
+              Rooted in Earth & Fire
+            </h1>
+          </div>
+        </div>
+
+        <!-- H2 -->
+        <div class="px-8 py-6 grid grid-cols-12 items-center">
+          <div class="col-span-3">
+            <span class="font-semibold text-[14px] text-[#1e1e1e] block">Section Title H2</span>
+            <span class="text-[12px] text-[#716d68]">Page & feature headers</span>
+          </div>
+          <div class="col-span-2 text-[12px] font-mono text-[#716d68]">
+            38px / 1.2<br><span class="text-[#a3704c]">Newsreader Regular</span>
+          </div>
+          <div class="col-span-7">
+            <h2 class="font-editorial text-[38px] leading-[1.2] font-normal text-[#1e1e1e]">
+              High-Fire Thermal Vitrification
+            </h2>
+          </div>
+        </div>
+
+        <!-- H3 -->
+        <div class="px-8 py-6 grid grid-cols-12 items-center">
+          <div class="col-span-3">
+            <span class="font-semibold text-[14px] text-[#1e1e1e] block">Card / Item Title H3</span>
+            <span class="text-[12px] text-[#716d68]">Product & pillar titles</span>
+          </div>
+          <div class="col-span-2 text-[12px] font-mono text-[#716d68]">
+            22px / 1.3<br><span class="text-[#a3704c]">Newsreader Medium</span>
+          </div>
+          <div class="col-span-7">
+            <h3 class="font-editorial text-[22px] leading-[1.3] font-medium text-[#1e1e1e]">
+              Choco Stripes Hand-Thrown Mug
+            </h3>
+          </div>
+        </div>
+
+        <!-- Body Regular -->
+        <div class="px-8 py-6 grid grid-cols-12 items-center">
+          <div class="col-span-3">
+            <span class="font-semibold text-[14px] text-[#1e1e1e] block">Body Regular</span>
+            <span class="text-[12px] text-[#716d68]">Standard descriptions</span>
+          </div>
+          <div class="col-span-2 text-[12px] font-mono text-[#716d68]">
+            15px / 1.6<br><span class="text-[#a3704c]">Plus Jakarta Regular</span>
+          </div>
+          <div class="col-span-7">
+            <p class="text-[15px] leading-[1.6] text-[#716d68] max-w-xl">
+              Dense high-fire clay sourced from local Iberian quarries, hand-wedged for tactile weight and natural heat retention during morning coffee pours.
+            </p>
+          </div>
+        </div>
+
+        <!-- Small / Caption -->
+        <div class="px-8 py-6 grid grid-cols-12 items-center">
+          <div class="col-span-3">
+            <span class="font-semibold text-[14px] text-[#1e1e1e] block">Caption / Footnote</span>
+            <span class="text-[12px] text-[#716d68]">Specs & micro-data</span>
+          </div>
+          <div class="col-span-2 text-[12px] font-mono text-[#716d68]">
+            12px / 1.4<br><span class="text-[#a3704c]">Plus Jakarta Regular</span>
+          </div>
+          <div class="col-span-7">
+            <span class="text-[12px] text-[#716d68]">
+              Kiln Batch #08 · Tested rim tapers · 300ml volume · Food safe certified
+            </span>
+          </div>
+        </div>
+
+        <!-- Uppercase Micro-Label -->
+        <div class="px-8 py-6 grid grid-cols-12 items-center">
+          <div class="col-span-3">
+            <span class="font-semibold text-[14px] text-[#1e1e1e] block">Uppercase Label</span>
+            <span class="text-[12px] text-[#716d68]">Tags & eyebrow chips</span>
+          </div>
+          <div class="col-span-2 text-[12px] font-mono text-[#716d68]">
+            11px / Tracking 0.2em<br><span class="text-[#a3704c]">Plus Jakarta Bold</span>
+          </div>
+          <div class="col-span-7">
+            <span class="text-[11px] tracking-[0.2em] uppercase font-bold text-[#a3704c]">
+              INITIATIVE 01 · ATELIER ARCHIVE · FORTHCOMING
+            </span>
+          </div>
+        </div>
+
+        <!-- Button Text -->
+        <div class="px-8 py-6 grid grid-cols-12 items-center">
+          <div class="col-span-3">
+            <span class="font-semibold text-[14px] text-[#1e1e1e] block">Button Label</span>
+            <span class="text-[12px] text-[#716d68]">Action pills & links</span>
+          </div>
+          <div class="col-span-2 text-[12px] font-mono text-[#716d68]">
+            12px / Tracking 0.14em<br><span class="text-[#a3704c]">Plus Jakarta Medium</span>
+          </div>
+          <div class="col-span-7">
+            <span class="text-[12px] tracking-[0.14em] uppercase font-medium text-[#1e1e1e]">
+              EXPLORE ATELIER ARCHIVE →
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 04. VISUAL HIERARCHY ================= -->
+  <section class="max-w-[1360px] mx-auto px-10 py-16 border-b border-[#e6e3df]">
+    <div class="flex items-center justify-between mb-10">
+      <div>
+        <span class="text-[11px] tracking-[0.2em] uppercase font-bold text-[#a3704c]">04</span>
+        <h2 class="font-editorial text-[34px] font-normal text-[#1e1e1e] tracking-tight">Visual Hierarchy in Context</h2>
+      </div>
+      <span class="text-[12px] uppercase tracking-[0.14em] text-[#716d68]">Stacking & Whitespace Rhythm</span>
+    </div>
+
+    <div class="grid grid-cols-12 gap-8 items-stretch">
+      <!-- Example A: Hero Banner Stacking -->
+      <div class="col-span-7 bg-[#191919] text-white rounded-2xl p-12 flex flex-col justify-between relative overflow-hidden shadow-lg">
+        <div class="absolute -right-10 -bottom-10 w-72 h-72 rounded-full bg-[#a3704c]/20 blur-3xl pointer-events-none"></div>
+
+        <div>
+          <!-- Level 1: Eyebrow Tag -->
+          <div class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-md px-3.5 py-1 rounded-full mb-6 border border-white/15">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#a3704c]"></span>
+            <span class="text-[10px] tracking-[0.2em] uppercase font-semibold text-white/90">Level 1 · Eyebrow Micro-Label (10px / 0.2em)</span>
+          </div>
+
+          <!-- Level 2: Headline -->
+          <h2 class="font-editorial text-[46px] leading-[1.12] font-normal text-white mb-4">
+            Level 2 · The Futures Kiln:<br>Tomorrow's Vessels.
+          </h2>
+
+          <!-- Level 3: Supporting Text -->
+          <p class="text-[15px] text-white/75 font-light leading-relaxed max-w-lg mb-8">
+            Level 3 · A dialogue between tactile stoneware, natural mineral glazes, and slow wheel throwing. We develop heirloom ceramic vessels designed to elevate daily coffee and tea rituals.
+          </p>
+
+          <!-- Level 4: Action Stack -->
+          <div class="flex items-center space-x-4">
+            <button class="bg-white text-[#1e1e1e] text-[12px] font-medium tracking-[0.14em] uppercase px-7 py-3 rounded-full hover:bg-white/90 transition-all">
+              Explore Collection
+            </button>
+            <button class="border border-white/40 text-white text-[12px] font-medium tracking-[0.14em] uppercase px-7 py-3 rounded-full hover:border-white transition-all">
+              Pre-Order Vessels
+            </button>
+          </div>
+        </div>
+
+        <div class="pt-8 mt-8 border-t border-white/10 flex items-center justify-between text-[11px] text-white/50">
+          <span>Hierarchy Rule: Contrast via Serif (H1) vs Sans (Label/CTA)</span>
+          <span class="font-mono text-white/80">Context: Hero Unit</span>
+        </div>
+      </div>
+
+      <!-- Example B: Section Content Block Stacking -->
+      <div class="col-span-5 bg-white border border-[#e6e3df] rounded-2xl p-10 flex flex-col justify-between shadow-sm">
+        <div>
+          <!-- Micro Label -->
+          <div class="text-[11px] tracking-[0.2em] uppercase font-bold text-[#a3704c] mb-3">
+            Initiative 01 · Craft Science
+          </div>
+
+          <!-- Section Headline -->
+          <h3 class="font-editorial text-[30px] leading-[1.2] font-normal text-[#1e1e1e] mb-3">
+            Cone 10 Thermal Vitrification
+          </h3>
+
+          <!-- Supporting Text -->
+          <p class="text-[14px] text-[#716d68] leading-relaxed mb-6">
+            Every crema cup is fired to 1280°C, melting raw quartz and silica directly into stone. This guarantees your morning espresso stays hot longer without staining porous clay walls.
+          </p>
+
+          <!-- Feature Bullets (Checkmarks) -->
+          <div class="space-y-3 mb-8">
+            <div class="flex items-start space-x-2.5">
+              <span class="material-symbols-outlined text-[18px] text-[#a3704c] shrink-0 mt-0.5">check_circle</span>
+              <span class="text-[13px] text-[#1e1e1e]"><strong>Dense Thermal Mass</strong>: Keeps crema at ideal temperature.</span>
+            </div>
+            <div class="flex items-start space-x-2.5">
+              <span class="material-symbols-outlined text-[18px] text-[#a3704c] shrink-0 mt-0.5">check_circle</span>
+              <span class="text-[13px] text-[#1e1e1e]"><strong>Food-Safe Verified</strong>: Free of toxic oxides and lead.</span>
+            </div>
+          </div>
+
+          <!-- Inline Text Link Action -->
+          <a href="#" class="inline-flex items-center text-[12px] font-semibold tracking-[0.14em] uppercase text-[#1e1e1e] hover:text-[#a3704c] transition-colors group">
+            <span>Read Formulation Protocol</span>
+            <span class="material-symbols-outlined text-[16px] ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="pt-6 mt-6 border-t border-[#e6e3df] flex items-center justify-between text-[11px] text-[#716d68]">
+          <span>Whitespace: 24px - 32px Vertical Rhythm</span>
+          <span class="font-mono text-[#1e1e1e]">Context: Editorial Body</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 05. BUTTONS ================= -->
+  <section class="max-w-[1360px] mx-auto px-10 py-16 border-b border-[#e6e3df]">
+    <div class="flex items-center justify-between mb-10">
+      <div>
+        <span class="text-[11px] tracking-[0.2em] uppercase font-bold text-[#a3704c]">05</span>
+        <h2 class="font-editorial text-[34px] font-normal text-[#1e1e1e] tracking-tight">Interactive Button Matrix</h2>
+      </div>
+      <span class="text-[12px] uppercase tracking-[0.14em] text-[#716d68]">Exact 4 Styles × 3 States</span>
+    </div>
+
+    <!-- Button Matrix Table -->
+    <div class="bg-white border border-[#e6e3df] rounded-2xl overflow-hidden shadow-sm">
+      <table class="w-full text-left border-collapse">
+        <thead>
+          <tr class="bg-[#f4f3f1]/60 border-b border-[#e6e3df] text-[11px] tracking-[0.16em] uppercase text-[#716d68] font-bold">
+            <th class="py-4 px-6 w-1/4">Button Style</th>
+            <th class="py-4 px-6 w-1/4">Normal State</th>
+            <th class="py-4 px-6 w-1/4">Hover State</th>
+            <th class="py-4 px-6 w-1/4">Disabled State</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e6e3df] text-[13px]">
+          <!-- Style 1: Primary Dark Pill -->
+          <tr>
+            <td class="py-6 px-6">
+              <span class="font-semibold text-[#1e1e1e] block">1. Primary Dark Pill</span>
+              <span class="text-[11px] text-[#716d68]">bg-[#191919] text-white rounded-full</span>
+            </td>
+            <td class="py-6 px-6">
+              <button class="bg-[#191919] text-white text-[12px] font-medium tracking-[0.14em] uppercase px-6 py-2.5 rounded-full inline-flex items-center space-x-2">
+                <span>Notify Me</span>
+                <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+              </button>
+            </td>
+            <td class="py-6 px-6">
+              <button class="bg-[#3a3a3a] shadow-md text-white text-[12px] font-medium tracking-[0.14em] uppercase px-6 py-2.5 rounded-full inline-flex items-center space-x-2">
+                <span>Notify Me</span>
+                <span class="material-symbols-outlined text-[14px] translate-x-0.5">arrow_forward</span>
+              </button>
+            </td>
+            <td class="py-6 px-6">
+              <button disabled class="bg-[#e6e3df] text-[#716d68]/60 text-[12px] font-medium tracking-[0.14em] uppercase px-6 py-2.5 rounded-full cursor-not-allowed inline-flex items-center space-x-2">
+                <span>Sold Out</span>
+              </button>
+            </td>
+          </tr>
+
+          <!-- Style 2: Secondary Outlined Pill -->
+          <tr>
+            <td class="py-6 px-6">
+              <span class="font-semibold text-[#1e1e1e] block">2. Outlined Pill</span>
+              <span class="text-[11px] text-[#716d68]">border border-[#1e1e1e] rounded-full</span>
+            </td>
+            <td class="py-6 px-6">
+              <button class="border border-[#1e1e1e] text-[#1e1e1e] text-[12px] font-medium tracking-[0.14em] uppercase px-6 py-2.5 rounded-full">
+                Explore Studio
+              </button>
+            </td>
+            <td class="py-6 px-6">
+              <button class="border border-[#1e1e1e] bg-[#1e1e1e] text-white text-[12px] font-medium tracking-[0.14em] uppercase px-6 py-2.5 rounded-full shadow-sm">
+                Explore Studio
+              </button>
+            </td>
+            <td class="py-6 px-6">
+              <button disabled class="border border-[#e6e3df] text-[#716d68]/50 text-[12px] font-medium tracking-[0.14em] uppercase px-6 py-2.5 rounded-full cursor-not-allowed">
+                Unavailable
+              </button>
+            </td>
+          </tr>
+
+          <!-- Style 3: White Pill Over Dark / Image -->
+          <tr class="bg-[#243028]/10">
+            <td class="py-6 px-6">
+              <span class="font-semibold text-[#1e1e1e] block">3. White Pill (Over Image)</span>
+              <span class="text-[11px] text-[#716d68]">bg-white text-[#1e1e1e] over dark overlay</span>
+            </td>
+            <td class="py-6 px-6">
+              <button class="bg-white text-[#1e1e1e] text-[12px] font-medium tracking-[0.14em] uppercase px-6 py-2.5 rounded-full shadow-sm">
+                Explore Collection
+              </button>
+            </td>
+            <td class="py-6 px-6">
+              <button class="bg-[#faf9f7] text-[#a3704c] text-[12px] font-medium tracking-[0.14em] uppercase px-6 py-2.5 rounded-full shadow-md">
+                Explore Collection
+              </button>
+            </td>
+            <td class="py-6 px-6">
+              <button disabled class="bg-white/60 text-[#716d68] text-[12px] font-medium tracking-[0.14em] uppercase px-6 py-2.5 rounded-full cursor-not-allowed">
+                Drop Ended
+              </button>
+            </td>
+          </tr>
+
+          <!-- Style 4: Text Link Action -->
+          <tr>
+            <td class="py-6 px-6">
+              <span class="font-semibold text-[#1e1e1e] block">4. Micro Text Action</span>
+              <span class="text-[11px] text-[#716d68]">Inline uppercase with arrow</span>
+            </td>
+            <td class="py-6 px-6">
+              <a href="#" class="inline-flex items-center text-[12px] font-medium tracking-[0.14em] uppercase text-[#1e1e1e] space-x-1.5">
+                <span>View Batch Notes</span>
+                <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+              </a>
+            </td>
+            <td class="py-6 px-6">
+              <a href="#" class="inline-flex items-center text-[12px] font-medium tracking-[0.14em] uppercase text-[#a3704c] space-x-2">
+                <span>View Batch Notes</span>
+                <span class="material-symbols-outlined text-[15px] translate-x-1 transition-transform">arrow_forward</span>
+              </a>
+            </td>
+            <td class="py-6 px-6">
+              <span class="inline-flex items-center text-[12px] font-medium tracking-[0.14em] uppercase text-[#716d68]/40 space-x-1.5 cursor-not-allowed">
+                <span>Archived</span>
+              </span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= 06. REUSABLE COMPONENTS ================= -->
+  <section class="max-w-[1360px] mx-auto px-10 py-16 border-b border-[#e6e3df]">
+    <div class="flex items-center justify-between mb-10">
+      <div>
+        <span class="text-[11px] tracking-[0.2em] uppercase font-bold text-[#a3704c]">06</span>
+        <h2 class="font-editorial text-[34px] font-normal text-[#1e1e1e] tracking-tight">Reusable Components Library</h2>
+      </div>
+      <span class="text-[12px] uppercase tracking-[0.14em] text-[#716d68]">Ceramics & Drinkware Elements</span>
+    </div>
+
+    <div class="grid grid-cols-12 gap-8">
+      <!-- Component 1: Product Card -->
+      <div class="col-span-4 bg-white border border-[#e6e3df] rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <span class="text-[10px] tracking-[0.16em] uppercase font-bold text-[#a3704c] block mb-3">Component: Product Card</span>
+          
+          <!-- Card Sample -->
+          <div class="border border-[#e6e3df] rounded-xl overflow-hidden bg-[#faf9f7] group">
+            <div class="relative aspect-[4/5] bg-[#f4f3f1] overflow-hidden flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVcEajnnDiUrgQrhI6OftvdAVKdTfBmQrK4NzqQAHEw4bS3KcRhI7pXRADlIkhyA-7qfFBqTI8Xf0Vx2IJqmCOtYNzAcey816yVMY0XOb2b5XYid0Oqp45akPMCG6BEbYNPDzWUGbxz_1Jw6LYYgDQlKLcA0xTOqsZiTHS09fCL38Q7VoWbapUZqMuiveNIwoYsWTgJIxrrh4Iual2GObP5fD6WJ0Jy8ZCd20FASkvEbjyQvoZ4IkV" alt="Choco Stripes Mug" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-[10px] tracking-wider uppercase font-semibold text-[#1e1e1e] px-2.5 py-1 rounded-md border border-[#e6e3df]">
+                In Stock
+              </span>
+            </div>
+            <div class="p-4 bg-white">
+              <span class="text-[11px] uppercase tracking-wider text-[#a3704c] font-medium block mb-1">Small-Batch Series</span>
+              <div class="flex items-baseline justify-between mb-2">
+                <h4 class="font-editorial text-[18px] font-medium text-[#1e1e1e]">Choco Stripes Mug</h4>
+                <span class="text-[14px] font-semibold text-[#1e1e1e]">€38</span>
+              </div>
+              <p class="text-[12px] text-[#716d68] line-clamp-1 mb-4">Hand-thrown stoneware with vertical chocolate slip.</p>
+              <button class="w-full bg-[#191919] hover:bg-[#333] text-white text-[11px] tracking-[0.14em] uppercase font-medium py-2.5 rounded-full transition-colors">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+        <p class="text-[11px] text-[#716d68] mt-4 pt-3 border-t border-[#e6e3df]">
+          Specs: Aspect ratio 4:5, 12px rounded image container, crisp tag badge.
+        </p>
+      </div>
+
+      <!-- Component 2: Centered Image Banner -->
+      <div class="col-span-8 bg-white border border-[#e6e3df] rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <span class="text-[10px] tracking-[0.16em] uppercase font-bold text-[#a3704c] block mb-3">Component: Centered Atmospheric Image Banner</span>
+          
+          <!-- Banner Sample -->
+          <div class="relative rounded-xl overflow-hidden h-[340px] flex items-center justify-center text-center p-8 group">
+            <img src="https://lh3.googleusercontent.com/aida/AEtjO1W001nomXRv8H8js5wy9vamKMgMcgihJ4W3fxCWq1mLst8tQ_N5NepgA8DUby7CvH-q6-a0FAl052crTrsPcB_Ob47Zm3rCHwaq53VRua4wRsmO84IIIoaJyzRdwoOWTrBSW1UhewYpZqaTYFmdHRuoFjLwhWxNdxp2jNt5GlB3p8idys4FQNyAnX770fcCP1PS_YHqRTZPI0ilPXODnDC_Pijb_b8XlVeM3uDNkW4" alt="Atmospheric Banner" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/45 backdrop-blur-[1px]"></div>
+            
+            <div class="relative z-10 max-w-xl text-white">
+              <span class="text-[10px] tracking-[0.25em] uppercase font-semibold text-white/80 block mb-3">Limited Kiln Allocation</span>
+              <h3 class="font-editorial text-[36px] leading-tight font-normal text-white mb-4">
+                Objects shaped to hold silence and warmth.
+              </h3>
+              <p class="text-[13px] text-white/80 font-light mb-6">
+                Join the crema Studio Dispatch. Members receive early access to seasonal kiln drops 24 hours prior to public release.
+              </p>
+              <button class="bg-white text-[#1e1e1e] text-[11px] tracking-[0.16em] uppercase font-medium px-8 py-3 rounded-full hover:bg-[#faf9f7] transition-all">
+                Explore The Collection
+              </button>
+            </div>
+          </div>
+        </div>
+        <p class="text-[11px] text-[#716d68] mt-4 pt-3 border-t border-[#e6e3df]">
+          Specs: 16:9 or panoramic banner with 45% black vignette, centered serif headline and white CTA pill.
+        </p>
+      </div>
+
+      <!-- Component 3: Feature / Pillar Card (01-04) -->
+      <div class="col-span-4 bg-white border border-[#e6e3df] rounded-2xl p-6 shadow-sm">
+        <span class="text-[10px] tracking-[0.16em] uppercase font-bold text-[#a3704c] block mb-3">Component: Craft Pillar Card</span>
+        <div class="bg-[#faf9f7] border border-[#e6e3df] rounded-xl p-6 flex flex-col justify-between h-[230px]">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-editorial text-[22px] italic text-[#a3704c]">01</span>
+              <span class="material-symbols-outlined text-[18px] text-[#716d68]">landscape</span>
+            </div>
+            <h4 class="font-editorial text-[19px] font-medium text-[#1e1e1e] mb-2">Single-Source Stoneware</h4>
+            <p class="text-[12px] text-[#716d68] leading-relaxed">
+              Dense high-fire clay sourced from local Iberian quarries, hand-wedged for tactile weight and natural heat retention.
+            </p>
+          </div>
+          <div class="text-[10px] tracking-[0.16em] uppercase font-bold text-[#716d68] border-t border-[#e6e3df] pt-3">
+            100% Natural Clay Body
+          </div>
+        </div>
+      </div>
+
+      <!-- Component 4: Filter Chips -->
+      <div class="col-span-4 bg-white border border-[#e6e3df] rounded-2xl p-6 shadow-sm">
+        <span class="text-[10px] tracking-[0.16em] uppercase font-bold text-[#a3704c] block mb-3">Component: Filter Chips (Shop & Catalog)</span>
+        <div class="bg-[#faf9f7] border border-[#e6e3df] rounded-xl p-6 h-[230px] flex flex-col justify-center space-y-4">
+          <div class="flex flex-wrap gap-2">
+            <button class="bg-[#191919] text-white text-[11px] font-medium tracking-wider uppercase px-4 py-2 rounded-full">
+              All Vessels (24)
+            </button>
+            <button class="bg-white border border-[#e6e3df] text-[#1e1e1e] text-[11px] font-medium tracking-wider uppercase px-4 py-2 rounded-full hover:border-[#1e1e1e]">
+              Mugs & Cups
+            </button>
+            <button class="bg-white border border-[#e6e3df] text-[#1e1e1e] text-[11px] font-medium tracking-wider uppercase px-4 py-2 rounded-full hover:border-[#1e1e1e]">
+              Tumblers
+            </button>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button class="bg-white border border-[#e6e3df] text-[#716d68] text-[11px] font-medium tracking-wider uppercase px-4 py-2 rounded-full">
+              Pour-Over Sets
+            </button>
+            <button class="bg-white border border-[#e6e3df] text-[#716d68] text-[11px] font-medium tracking-wider uppercase px-4 py-2 rounded-full">
+              Limited Drops
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Component 5: Newsletter Inline Form -->
+      <div class="col-span-4 bg-white border border-[#e6e3df] rounded-2xl p-6 shadow-sm">
+        <span class="text-[10px] tracking-[0.16em] uppercase font-bold text-[#a3704c] block mb-3">Component: Dispatch Newsletter Bar</span>
+        <div class="bg-[#faf9f7] border border-[#e6e3df] rounded-xl p-6 h-[230px] flex flex-col justify-center">
+          <label class="text-[11px] uppercase tracking-[0.16em] font-semibold text-[#1e1e1e] block mb-2">Studio Dispatch</label>
+          <div class="flex items-center bg-white border border-[#e6e3df] rounded-full p-1 pl-4 mb-2 focus-within:border-[#1e1e1e]">
+            <input type="email" placeholder="Enter your email address" class="w-full text-[12px] bg-transparent outline-none text-[#1e1e1e]">
+            <button class="bg-[#191919] hover:bg-[#333] text-white text-[10px] tracking-[0.14em] uppercase font-semibold px-4 py-2 rounded-full transition-colors">
+              Join
+            </button>
+          </div>
+          <span class="text-[10px] text-[#716d68]">Small batch only · Zero spam ever</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 07. IMAGES AND SECTIONS ================= -->
+  <section class="max-w-[1360px] mx-auto px-10 py-16 border-b border-[#e6e3df]">
+    <div class="flex items-center justify-between mb-10">
+      <div>
+        <span class="text-[11px] tracking-[0.2em] uppercase font-bold text-[#a3704c]">07</span>
+        <h2 class="font-editorial text-[34px] font-normal text-[#1e1e1e] tracking-tight">Images, Aspect Ratios & Section Rhythms</h2>
+      </div>
+      <span class="text-[12px] uppercase tracking-[0.14em] text-[#716d68]">Spatial Architecture</span>
+    </div>
+
+    <!-- Image Ratios Row -->
+    <div class="grid grid-cols-3 gap-8 mb-12">
+      <!-- 4:5 Portrait Ratio -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-6">
+        <div class="aspect-[4/5] bg-[#f4f3f1] rounded-xl overflow-hidden mb-4 relative">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWaB2GWiY9X4L3XLJzooI1tIw7kKRo_IOQCxAIOb4zlLbzpj3tGyuGy34I4zx77lyHKY9iboIpfK8bcrtbZsNXH3kywKE9Xa5SJHyOCtKfbbdLRIyjZC0qJV50dJJLRqkjw8apinNcsel5HOsyhhCQUhyd-r6p75IU1GLXBTK9y-Q86K7pAHD_DHtNspYnlLzEqlgDBypMU51siMgi0rMJL2HCGc_lFwmCZsUPpqOLQSZFC1gbtSSQ" alt="Ceramic Mug" class="w-full h-full object-cover">
+          <span class="absolute bottom-2 left-2 bg-black/60 text-white text-[10px] font-mono px-2 py-0.5 rounded">4:5 Product Catalog</span>
+        </div>
+        <h4 class="text-[14px] font-semibold text-[#1e1e1e]">4:5 Vertical Focus</h4>
+        <p class="text-[12px] text-[#716d68] leading-relaxed">
+          Standard for all ceramic mug items, tumblers, and product listings in SHOP and PDP galleries. Rounded corners: <span class="font-mono">rounded-xl (12px)</span>.
+        </p>
+      </div>
+
+      <!-- 1:1 Square Ratio -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-6">
+        <div class="aspect-square bg-[#f4f3f1] rounded-xl overflow-hidden mb-4 relative">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuASeZ3AfIZmSZLvQwsliGrjoNEQcU0RBuNrYBVACHqbh2AMkhdbbnNDEnIIGxPKZkCR5AD1PZjgCM6qC_JSgW_nMZw16IGsMN_JLY3PiSAxqfrp5osQ_DToiRr4sA-pqzDFVtObmAGRRF6oddV_B0Xmzec-WqdUC-BCzo0JfuZtUg8-hM01d2sE00FJWM3MAmUirLV5ZzY2PeHh5qzufz53_vCs--JyIo_PzQw2CtO7-S_8zZEEJJq-" alt="Potter Wheel" class="w-full h-full object-cover">
+          <span class="absolute bottom-2 left-2 bg-black/60 text-white text-[10px] font-mono px-2 py-0.5 rounded">1:1 Atelier Wheel Detail</span>
+        </div>
+        <h4 class="text-[14px] font-semibold text-[#1e1e1e]">1:1 Square Atelier Detail</h4>
+        <p class="text-[12px] text-[#716d68] leading-relaxed">
+          Used in ABOUT and FUTURES for artisan hands on the pottery wheel, glazing demonstrations, and macro ceramic textures.
+        </p>
+      </div>
+
+      <!-- 16:9 Landscape Ratio -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-6">
+        <div class="aspect-[16/9] bg-[#f4f3f1] rounded-xl overflow-hidden mb-4 relative">
+          <img src="https://lh3.googleusercontent.com/aida/AEtjO1VZHWw_pee3cjDrFvRgDjT-AxEqXnGeULGYCQ2DaNMFblafzmpO9vpJLSo8WTME2wOTEgAh3_rStIXeYPwZ2osbDXZi0h6DtasZYPFkzVw_JXRv7LfP9qEr0d_UQ5hlNIdNx5z-v8u-hTowEq8O7S1I5p4RJLUhxVzP_FqvL5431Je22sd-TjCTQFUbbqWx5fVBZiuRpbrXp-9BEMzef5Ksmd4BiSo3P6uQyW0DvvSE" alt="Ceramic Collection" class="w-full h-full object-cover">
+          <span class="absolute bottom-2 left-2 bg-black/60 text-white text-[10px] font-mono px-2 py-0.5 rounded">16:9 Editorial Landscape</span>
+        </div>
+        <h4 class="text-[14px] font-semibold text-[#1e1e1e]">16:9 Widescreen Editorial</h4>
+        <p class="text-[12px] text-[#716d68] leading-relaxed">
+          Used in Hero headers, video placeholders, and pre-footer community banners. Rounded corners: <span class="font-mono">rounded-2xl (16px)</span>.
+        </p>
+      </div>
+    </div>
+
+    <!-- Section Background Alternation Guide -->
+    <div class="bg-[#f4f3f1] border border-[#e6e3df] rounded-2xl p-8">
+      <h3 class="font-editorial text-[22px] font-normal text-[#1e1e1e] mb-4">Background Alternation & Spacing System</h3>
+      <div class="grid grid-cols-3 gap-6 text-[13px] text-[#716d68]">
+        <div class="bg-[#faf9f7] p-5 rounded-xl border border-[#e6e3df]">
+          <span class="font-semibold text-[#1e1e1e] block mb-1">Canvas Spacing Rhythm</span>
+          Section vertical padding is standardized at <code class="font-mono text-[#a3704c]">py-16 (64px)</code> or <code class="font-mono text-[#a3704c]">py-20 (80px)</code>. Card grids use consistent <code class="font-mono text-[#a3704c]">gap-6 (24px)</code> or <code class="font-mono text-[#a3704c]">gap-8 (32px)</code>.
+        </div>
+        <div class="bg-[#faf9f7] p-5 rounded-xl border border-[#e6e3df]">
+          <span class="font-semibold text-[#1e1e1e] block mb-1">Surface Alternation</span>
+          Pages alternate rhythmically between <code class="font-mono text-[#1e1e1e]">#FAF9F7</code> (bedrock) and soft tinted <code class="font-mono text-[#1e1e1e]">#F4F3F1</code> to group related topics without harsh borders.
+        </div>
+        <div class="bg-[#faf9f7] p-5 rounded-xl border border-[#e6e3df]">
+          <span class="font-semibold text-[#1e1e1e] block mb-1">Zero Drop Shadows</span>
+          Elevation is strictly architectural: conveyed through 1px border lines (<code class="font-mono text-[#1e1e1e]">#E6E3DF</code>) and subtle tonal steps, rejecting heavy blur shadows.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 08. NAVIGATION AND FOOTER SPECIMENS ================= -->
+  <section class="max-w-[1360px] mx-auto px-10 py-16 border-b border-[#e6e3df]">
+    <div class="flex items-center justify-between mb-10">
+      <div>
+        <span class="text-[11px] tracking-[0.2em] uppercase font-bold text-[#a3704c]">08</span>
+        <h2 class="font-editorial text-[34px] font-normal text-[#1e1e1e] tracking-tight">Navigation & Footer Specimen</h2>
+      </div>
+      <span class="text-[12px] uppercase tracking-[0.14em] text-[#716d68]">Exact Components from 6 Pages</span>
+    </div>
+
+    <!-- Header Specimen Frame -->
+    <div class="mb-10">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-[11px] tracking-[0.16em] uppercase font-semibold text-[#1e1e1e]">Header Component (Logo Left · Centered Links · Icons Right)</span>
+        <span class="text-[11px] text-[#716d68]">Height: 80px · Sticky on all 6 pages</span>
+      </div>
+
+      <div class="bg-[#faf9f7] border border-[#e6e3df] rounded-2xl px-10 h-20 flex items-center justify-between shadow-sm">
+        <!-- Logo Left -->
+        <a href="#" class="font-editorial text-[28px] font-medium tracking-tight text-[#1e1e1e] lowercase">
+          crema.
+        </a>
+
+        <!-- Centered Links -->
+        <nav class="flex items-center space-x-10 text-[13px] tracking-[0.14em] uppercase font-medium">
+          <span class="text-[#1e1e1e] border-b-2 border-[#1e1e1e] pb-1 font-semibold">Home</span>
+          <span class="text-[#716d68]">Shop</span>
+          <span class="text-[#716d68]">Futures</span>
+          <span class="text-[#716d68]">About</span>
+        </nav>
+
+        <!-- Icons Right -->
+        <div class="flex items-center space-x-6 text-[#1e1e1e]">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+          <span class="material-symbols-outlined text-[20px]">person</span>
+          <div class="flex items-center">
+            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+            <span class="ml-1 text-[10px] font-semibold bg-[#1e1e1e] text-white rounded-full w-4 h-4 flex items-center justify-center">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Specimen Frame -->
+    <div>
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-[11px] tracking-[0.16em] uppercase font-semibold text-[#1e1e1e]">Footer Component (4-Column Layout + Dispatch Newsletter)</span>
+        <span class="text-[11px] text-[#716d68]">Shared across HOME, SHOP, PDP, FUTURES, ABOUT</span>
+      </div>
+
+      <footer class="bg-[#f4f3f1] border border-[#e6e3df] rounded-2xl p-12 text-[#1e1e1e]">
+        <div class="grid grid-cols-12 gap-10 pb-12 border-b border-[#e6e3df]">
+          <!-- Col 1: Wordmark & Newsletter -->
+          <div class="col-span-5 pr-8">
+            <span class="font-editorial text-[32px] font-medium tracking-tight text-[#1e1e1e] block mb-3 lowercase">
+              crema.
+            </span>
+            <p class="text-[13px] text-[#716d68] leading-relaxed mb-6">
+              Tactile living objects and slow ritual ceramics. Hand-thrown and small-batch finished in Europe.
+            </p>
+
+            <span class="text-[11px] uppercase tracking-[0.16em] font-semibold text-[#1e1e1e] block mb-2">Studio Dispatch</span>
+            <div class="flex items-center bg-white border border-[#e6e3df] rounded-full p-1 pl-4 mb-2 max-w-sm">
+              <input type="email" placeholder="Enter your email address" class="w-full text-[12px] bg-transparent outline-none">
+              <button class="bg-[#191919] text-white text-[10px] tracking-wider uppercase font-semibold px-4 py-2 rounded-full">
+                Join
+              </button>
+            </div>
+            <span class="text-[10px] text-[#716d68]">Small batch only · Zero spam ever</span>
+          </div>
+
+          <!-- Col 2: Collections -->
+          <div class="col-span-2">
+            <span class="text-[11px] uppercase tracking-[0.16em] font-bold text-[#1e1e1e] block mb-4">Collections</span>
+            <ul class="space-y-2 text-[13px] text-[#716d68]">
+              <li><a href="#" class="hover:text-[#1e1e1e]">Mugs & Drinkware</a></li>
+              <li><a href="#" class="hover:text-[#1e1e1e]">Stripes & Checkers</a></li>
+              <li><a href="#" class="hover:text-[#1e1e1e]">Stackable Sets</a></li>
+              <li><a href="#" class="hover:text-[#1e1e1e]">Studio Tumblers</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Client Care -->
+          <div class="col-span-2">
+            <span class="text-[11px] uppercase tracking-[0.16em] font-bold text-[#1e1e1e] block mb-4">Client Care</span>
+            <ul class="space-y-2 text-[13px] text-[#716d68]">
+              <li><a href="#" class="hover:text-[#1e1e1e]">FAQ</a></li>
+              <li><a href="#" class="hover:text-[#1e1e1e]">Order Inquiries</a></li>
+              <li><a href="#" class="hover:text-[#1e1e1e]">Shipping & Breakage</a></li>
+              <li><a href="#" class="hover:text-[#1e1e1e]">Ceramic Care Guide</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Studio & Region -->
+          <div class="col-span-3">
+            <span class="text-[11px] uppercase tracking-[0.16em] font-bold text-[#1e1e1e] block mb-4">The Studio</span>
+            <ul class="space-y-2 text-[13px] text-[#716d68] mb-6">
+              <li><a href="#" class="hover:text-[#1e1e1e]">Our Philosophy</a></li>
+              <li><a href="#" class="hover:text-[#1e1e1e]">Kiln & Glaze Craft</a></li>
+              <li><a href="#" class="hover:text-[#1e1e1e]">Sustainability</a></li>
+            </ul>
+            <div class="pt-4 border-t border-[#e6e3df]">
+              <span class="text-[10px] uppercase tracking-wider text-[#716d68] block mb-1">Region</span>
+              <span class="text-[12px] font-medium text-[#1e1e1e] flex items-center">
+                🌐 Europe (EUR €) · Duties included
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sub-footer Legal Bar -->
+        <div class="pt-8 flex items-center justify-between text-[11px] text-[#716d68]">
+          <p>© 2024 CREMA Living Objects. All rights reserved. Tactile living ceramics hand-thrown with intention.</p>
+          <div class="flex space-x-6">
+            <a href="#" class="hover:text-[#1e1e1e]">Terms of Service</a>
+            <a href="#" class="hover:text-[#1e1e1e]">Privacy Policy</a>
+            <a href="#" class="hover:text-[#1e1e1e]">Accessibility</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ================= 09. IMPLEMENTATION NOTES ================= -->
+  <section class="max-w-[1360px] mx-auto px-10 py-16">
+    <div class="flex items-center justify-between mb-10">
+      <div>
+        <span class="text-[11px] tracking-[0.2em] uppercase font-bold text-[#a3704c]">09</span>
+        <h2 class="font-editorial text-[34px] font-normal text-[#1e1e1e] tracking-tight">Implementation & Frontend Notes</h2>
+      </div>
+      <span class="text-[12px] uppercase tracking-[0.14em] text-[#716d68]">Developer Architecture</span>
+    </div>
+
+    <div class="grid grid-cols-3 gap-8">
+      <!-- List 1: Components that repeat across pages -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-7 shadow-sm">
+        <div class="w-8 h-8 rounded-full bg-[#f4f3f1] text-[#a3704c] flex items-center justify-center mb-4">
+          <span class="material-symbols-outlined text-[18px]">repeat</span>
+        </div>
+        <h3 class="text-[15px] font-bold text-[#1e1e1e] mb-2">Repeating Components</h3>
+        <p class="text-[12px] text-[#716d68] mb-4">Core modules engineered for 100% parity across all 6 pages:</p>
+        
+        <ul class="space-y-2.5 text-[12px] text-[#1e1e1e]">
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#a3704c]"></span>
+            <span><strong>Header Navbar</strong>: Logo left, 4 centered links, icons right.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#a3704c]"></span>
+            <span><strong>Pre-Footer Banner</strong>: Full-width atmospheric coffee photo CTA.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#a3704c]"></span>
+            <span><strong>Footer Matrix</strong>: 4 columns, legal line, and Dispatch bar.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#a3704c]"></span>
+            <span><strong>Product Cards</strong>: 4:5 image frame, price, pill button.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#a3704c]"></span>
+            <span><strong>Pill Buttons</strong>: Standardized rounded-full geometry.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- List 2: Static parts -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-7 shadow-sm">
+        <div class="w-8 h-8 rounded-full bg-[#f4f3f1] text-[#a3704c] flex items-center justify-center mb-4">
+          <span class="material-symbols-outlined text-[18px]">article</span>
+        </div>
+        <h3 class="text-[15px] font-bold text-[#1e1e1e] mb-2">Static Architectural Parts</h3>
+        <p class="text-[12px] text-[#716d68] mb-4">Informational blocks rendered statically without state overhead:</p>
+        
+        <ul class="space-y-2.5 text-[12px] text-[#1e1e1e]">
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#716d68]"></span>
+            <span><strong>Atelier Manifesto</strong>: Brand story in ABOUT and HOME.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#716d68]"></span>
+            <span><strong>Craft Pillars (01–04)</strong>: Vitrification and clay notes.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#716d68]"></span>
+            <span><strong>Legal Footnotes</strong>: Copyright, GDPR, and shipping policies.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#716d68]"></span>
+            <span><strong>Provenance Badges</strong>: 100% Food Safe, Lead Free, Cone 10.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#716d68]"></span>
+            <span><strong>Image Galleries</strong>: Static responsive photo grids.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- List 3: Parts that will need interaction later -->
+      <div class="bg-white border border-[#e6e3df] rounded-2xl p-7 shadow-sm">
+        <div class="w-8 h-8 rounded-full bg-[#f4f3f1] text-[#a3704c] flex items-center justify-center mb-4">
+          <span class="material-symbols-outlined text-[18px]">touch_app</span>
+        </div>
+        <h3 class="text-[15px] font-bold text-[#1e1e1e] mb-2">Interactive Elements Needed</h3>
+        <p class="text-[12px] text-[#716d68] mb-4">Components requiring frontend JavaScript state management:</p>
+        
+        <ul class="space-y-2.5 text-[12px] text-[#1e1e1e]">
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#191919]"></span>
+            <span><strong>Cart Drawer / Counter</strong>: Slide-out panel, badge update.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#191919]"></span>
+            <span><strong>Catalog Filter Chips</strong>: Active filtering in SHOP without reload.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#191919]"></span>
+            <span><strong>PDP Product Gallery</strong>: Thumbnail switching & zoom overlay.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#191919]"></span>
+            <span><strong>Login Form & Validation</strong>: Email/password auth submission.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#191919]"></span>
+            <span><strong>Dispatch Newsletter</strong>: Async POST request & success confirmation.</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#191919]"></span>
+            <span><strong>Hover & Focus Transitions</strong>: 150ms smooth transition states.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL FRAME CLOSING ================= -->
+  <div class="w-full bg-[#faf9f7] border-t border-[#e6e3df] py-4 text-center text-[11px] text-[#716d68]">
+    <span>CREMA Design System Specification · 1440px Desktop Boundary · Frame Ends Exactly Here</span>
+  </div>
+
+</body>
+</html>
