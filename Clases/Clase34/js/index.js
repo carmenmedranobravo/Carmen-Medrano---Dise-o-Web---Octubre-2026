@@ -41,12 +41,17 @@ let imageInput = document.getElementById('image-url')
 let uploadButton = document.getElementById('upload')
 let galleryGrid = document.getElementById('gallery-grid') 
 
-let gallery = []
+//let gallery = JSON.parse(localStorage.getItem('saved-gallery')) || [] -> Hace lo mismo que lo de abajo pero mas corto
+
+let gallery = JSON.parse(localStorage.getItem('saved-gallery')) ? JSON.parse(localStorage.getItem('saved-gallery')) : []
+createGallery()
+
 
 uploadButton.addEventListener('click', (e)=> {
     e.preventDefault()
     if (imageInput.value != ''){
         gallery.push(imageInput.value)
+        localStorage.setItem('saved-gallery', JSON.stringify(gallery))
         createGallery()
     }else{
         alert('Eres bobo o qué?')
